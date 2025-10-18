@@ -1,0 +1,1001 @@
+id_cliente,fecha_compra,monto_compra,categoria_producto,sucursal
+1,3/10/2025,$7.67,Electronics,Shaft
+2,4/22/2025,$2.14,Health,Gaowu
+3,5/25/2025,$1.88,Accessories,Pŭrvomaytsi
+4,5/1/2025,$6.66,Food - Snacks,Cirangkong
+5,3/6/2025,$2.11,Home,Miras
+6,3/22/2025,$5.57,Home,Miami Beach
+7,7/27/2025,$9.21,Food - Meat,Daba
+8,9/4/2025,$8.93,Food - Prepared Foods,Morangis
+9,7/22/2025,$6.81,Food - Spices,Hezhai
+10,5/15/2025,$2.15,Food - Meat,Voloshka
+11,11/29/2024,$5.78,Food - Snacks,Dresi Wetan
+12,7/10/2025,$3.89,Food - Baking,Luotuo
+13,12/3/2024,$3.03,Toys,Kalmar
+14,5/20/2025,$3.27,Food - Bakery,Carmelo
+15,9/26/2025,$2.20,Food - Nuts,Stende
+16,12/24/2024,$3.01,Audio,Palmas de Monte Alto
+17,7/7/2025,$4.13,Food - Canned Goods,São Sebastião do Caí
+18,12/20/2024,$2.46,Food - Produce,Badu
+19,12/28/2024,$5.45,Kitchen,Fenoarivo Be
+20,7/11/2025,$3.11,Food - Bakery,Ban Houakhoua
+21,5/17/2025,$3.37,Food - Frozen Meals,Baicheng
+22,2/10/2025,$7.74,Electronics,Colón
+23,5/11/2025,$8.02,Food - Breakfast,Góra
+24,11/11/2024,$3.54,Clothing - Footwear,Borovskiy
+25,2/6/2025,$1.74,Outdoor,Corbeil-Essonnes
+26,2/18/2025,$3.30,Electronics,Gimbi
+27,1/10/2025,$9.47,Pets,Newbiggin
+28,1/25/2025,$8.33,Clothing - Dresses,Lakshmīpur
+29,3/19/2025,$0.36,Food - Bakery,Chengzhai
+30,12/26/2024,$7.07,Gaming,Lorino
+31,10/9/2025,$0.92,Music,Norak
+32,6/11/2025,$1.76,Food - Dairy,Udon Thani
+33,1/10/2025,$7.05,Food - Grains,Xinquan
+34,9/1/2025,$7.47,Food - Frozen Vegetables,Sampacho
+35,10/25/2024,$7.88,Kitchen,Mirów
+36,3/24/2025,$8.83,Outdoor,Ganting
+37,12/14/2024,$4.79,Food - Condiments,Paris 10
+38,2/12/2025,$5.67,Accessories,Nova Granada
+39,2/20/2025,$2.33,Accessories,Cilentung
+40,11/19/2024,$8.69,Food - Cheese,Porsgrunn
+41,4/8/2025,$5.91,Audio,Paris 15
+42,5/9/2025,$6.91,Outdoor,Sentul
+43,7/5/2025,$7.31,Kitchen,Piñahan
+44,8/17/2025,$1.50,Food - Grains,Ocho Rios
+45,7/24/2025,$5.12,Clothing - Tops,Ramotswa
+46,10/15/2025,$6.17,Food - Breakfast,Montauban
+47,3/17/2025,$6.85,Food - Frozen Foods,Norak
+48,1/13/2025,$9.26,Travel,Varge Mondar
+49,3/6/2025,$0.23,Outdoor,La Esperanza
+50,2/27/2025,$6.93,Toys,Markaz-e Ḩukūmat-e Darwēshān
+51,3/4/2025,$2.86,Clothing,Tianjiazhai
+52,3/18/2025,$3.55,Food - Frozen Foods,Kaum
+53,6/17/2025,$3.55,Food - Grains,Le Kremlin-Bicêtre
+54,7/25/2025,$6.46,Automotive,Ambato Boeny
+55,10/26/2024,$7.85,Outdoor,Daping
+56,1/15/2025,$4.22,Food - Oils,Stod
+57,5/27/2025,$9.31,Food - Prepared Meals,Shanghe
+58,10/4/2025,$3.59,Clothing - Accessories,Faleula
+59,12/15/2024,$3.94,Food - Nuts,Cruzeiro
+60,8/28/2025,$2.71,Food - Breakfast,Datartua
+61,7/26/2025,$2.23,Food - Snacks,Burgaltay
+62,12/24/2024,$1.07,Food - Cooking Oil,Kinlough
+63,11/14/2024,$7.90,Tools,Francisco Villa
+64,5/25/2025,$6.31,Clothing - Outerwear,Bouabout
+65,7/20/2025,$0.72,Food - Prepared Foods,Odolena Voda
+66,1/30/2025,$0.50,Food - Beverages,Karanglincak
+67,12/19/2024,$0.09,Food - Confectionery,Nakama
+68,6/25/2025,$4.73,Kitchen,Kotlyarevskaya
+69,5/18/2025,$0.57,Kitchen,Zhuli
+70,10/26/2024,$1.52,Food - Salads,Donskoy
+71,12/16/2024,$7.21,Food - Dips,Uppsala
+72,1/24/2025,$8.62,Pets,Citeguh
+73,1/24/2025,$6.39,Pets,Sukolilo
+74,1/14/2025,$1.03,Fitness,Kasui
+75,9/22/2025,$7.77,Food - Pasta,Xiaogang
+76,5/8/2025,$3.22,Sports,Abū Qalqal
+77,4/5/2025,$2.49,Food - Condiments,Patos Fshat
+78,11/29/2024,$2.82,Kitchen,Liješnica
+79,12/21/2024,$8.25,Kitchen,Pueblo Nuevo
+80,12/25/2024,$7.06,Health,Long Layu
+81,1/7/2025,$3.30,Food - Salads,Al Qaţn
+82,9/15/2025,$1.06,Food - Meats,Jevišovice
+83,4/20/2025,$3.04,Pets,Changyuan
+84,10/16/2025,$9.30,Clothing,Fufang
+85,12/22/2024,$4.29,Food - Snacks,Yazykovo
+86,6/1/2025,$5.51,Automotive,Al Ḩajar al Aswad
+87,6/22/2025,$2.34,Clothing - Pants,Junzhuang
+88,3/31/2025,$0.93,Food - Snacks,Lafayette
+89,5/14/2025,$4.74,Food - Dairy Alternatives,Dimovo
+90,6/18/2025,$6.60,Food - Snacks,Yuncheng
+91,11/29/2024,$6.99,Kitchen,Bijelo Polje
+92,5/13/2025,$8.28,Tools,Štoky
+93,10/9/2025,$6.08,Fitness,Chengjiao
+94,8/14/2025,$6.00,Food - Beverages,Yantianhe
+95,2/1/2025,$4.39,Smart Home,Selebi-Phikwe
+96,2/8/2025,$3.82,Art Supplies,Dajanrurung
+97,7/27/2025,$9.76,Home,Xintian
+98,5/23/2025,$3.69,Books,Camangcamang
+99,2/19/2025,$2.37,Food - Salads,Libao
+100,5/9/2025,$1.99,Food - Meat,Yashiro
+101,9/2/2025,$4.85,Kitchen,Gangba
+102,1/20/2025,$8.86,Health,Telsiai
+103,10/26/2024,$0.45,Food - Frozen Desserts,Zhongshan
+104,8/2/2025,$7.28,Food - Grains,Pontinha
+105,8/8/2025,$3.38,Kitchen,Kubangkondang
+106,5/14/2025,$9.85,Food - Canned Goods,Muyinga
+107,7/3/2025,$8.80,Health,Ziyang
+108,3/15/2025,$1.74,Electronics,Nizhniy Tagil
+109,4/16/2025,$9.30,Kitchen,Xiangzhu
+110,6/29/2025,$0.74,Garden,Shajing
+111,8/4/2025,$3.64,Kitchen,Dobřív
+112,1/8/2025,$1.58,Food - Baking Goods,Minneapolis
+113,10/17/2024,$3.47,Food - Salads,Reni
+114,4/21/2025,$5.43,Audio,Banjar Pangkungkarung Kangin
+115,3/13/2025,$3.92,Outdoor,Anping
+116,2/3/2025,$3.76,Food - Seafood,Campo Quijano
+117,3/4/2025,$5.65,Food - Frozen Food,Velyki Sorochyntsi
+118,12/21/2024,$7.54,Clothing - Tops,Ganjiangtou
+119,4/12/2025,$8.99,Food - Condiments,Kimje
+120,7/17/2025,$8.58,Clothing - Activewear,Sainte-Geneviève-des-Bois
+121,2/13/2025,$3.65,Food - Frozen Foods,Boucinha
+122,5/27/2025,$4.09,Food - Baking,Trondheim
+123,9/2/2025,$5.10,Health,Praia do Ribatejo
+124,4/13/2025,$9.19,Clothing - Tops,Pancanagara
+125,11/12/2024,$4.03,Home,Sar Chakān
+126,1/14/2025,$3.96,Outdoor,Sainte-Martine
+127,7/13/2025,$9.24,Travel,Quisao
+128,10/12/2025,$4.06,Fitness,Bang Len
+129,1/4/2025,$4.46,Accessories,Jinquan
+130,12/9/2024,$7.95,Food - Cooking Kits,Semamung
+131,8/26/2025,$0.81,Food - Dairy,Chełmża
+132,12/29/2024,$10.00,Fitness,Priboj
+133,8/5/2025,$7.35,Food - Breakfast,Gao’an
+134,4/13/2025,$3.57,Home,Al Mazra‘ah
+135,7/11/2025,$0.31,Food - Frozen Foods,Xinglongquan
+136,5/24/2025,$1.90,Food - Dairy Alternatives,Lafiagi
+137,7/21/2025,$5.68,Food - Frozen Foods,Frolovo
+138,10/13/2025,$9.56,Food - Dairy Alternatives,Erechim
+139,9/19/2025,$6.73,Home,Paris 18
+140,2/3/2025,$0.13,Office,Huogezhuang
+141,9/20/2025,$6.52,Food - Baking,Putrajaya
+142,4/7/2025,$5.25,Garden,Rukem
+143,3/21/2025,$6.61,Sports,Burujul
+144,12/24/2024,$3.91,Kitchen,Alikalia
+145,8/30/2025,$4.85,Toys,Niuzhuang
+146,10/31/2024,$0.11,Accessories,Adelaide Mail Centre
+147,2/7/2025,$1.58,Beauty,Liangkou
+148,2/9/2025,$0.66,Food - Frozen Foods,Lanlacuni Bajo
+149,8/9/2025,$5.29,Food - Prepared Meals,Cabouco
+150,7/3/2025,$0.04,Travel,Mauloo
+151,2/27/2025,$7.01,Food - Salads,Tolomango
+152,2/17/2025,$6.76,Clothing - Accessories,Vybor
+153,10/16/2025,$3.22,Food - Produce,Bergvliet
+154,9/18/2025,$4.54,Clothing - Sweaters,Lenghu
+155,3/2/2025,$1.66,Home,Sparks
+156,9/20/2025,$1.22,Food - Dips,Zeqin
+157,11/14/2024,$4.60,Food - Dips,Habo
+158,11/26/2024,$3.16,Food - Sauces,Flor da Rosa
+159,10/22/2024,$8.27,Food - Snacks,Shuangmiaojie
+160,9/11/2025,$8.52,Outdoor,Gaogu
+161,5/26/2025,$4.36,Fitness,Resende
+162,4/20/2025,$1.17,Garden,Garden Grove
+163,12/27/2024,$1.80,Pets,Tiyuguan
+164,4/4/2025,$7.51,Clothing - Bottoms,Saint-Bruno-de-Montarville
+165,11/6/2024,$9.31,Pets,Pasauran
+166,9/7/2025,$7.22,Fitness,Plymouth
+167,12/8/2024,$9.07,Food - Frozen Foods,Matatiele
+168,8/7/2025,$9.89,Accessories,Lakota
+169,7/24/2025,$3.54,Audio,Hachiōji
+170,12/23/2024,$9.01,Home,Yanjiang
+171,8/30/2025,$3.48,Home,Naga
+172,2/2/2025,$1.66,Food - Grains,Troitsk
+173,6/26/2025,$7.01,Clothing - Pants,Paris 17
+174,12/15/2024,$3.47,Food - Spices,Xichang
+175,6/30/2025,$1.67,Food - Snacks,L'Union
+176,2/2/2025,$7.14,Kitchen,Pau
+177,4/17/2025,$1.26,Pets,Santo Aleixo
+178,5/8/2025,$1.05,Food - Prepared Meals,Tullamore
+179,7/3/2025,$2.72,Food - Frozen Foods,Eyvān
+180,6/20/2025,$5.23,Toys,Tuhe
+181,6/3/2025,$9.59,Gaming,Michałowo
+182,2/25/2025,$6.62,Food - Breakfast,Rudnichnyy
+183,3/12/2025,$2.30,Food - Sauces,Krajan Rowokangkung
+184,8/10/2025,$1.09,Home,Zharkent
+185,3/11/2025,$4.68,Office,Beichan
+186,6/1/2025,$6.85,Health,Nagrog
+187,8/18/2025,$5.45,Health,Dapaong
+188,11/19/2024,$9.61,Food - Condiments,Da’an
+189,6/25/2025,$5.77,Automotive,Rakvere
+190,5/30/2025,$6.87,Food - Canned Goods,Rzhavki
+191,7/29/2025,$0.98,Food - Snacks,Zaqatala
+192,11/23/2024,$2.43,Food - Prepared Foods,Hongyang
+193,2/6/2025,$4.73,Beauty,Kapsabet
+194,1/5/2025,$6.30,Food - Condiments,Tallahassee
+195,12/3/2024,$6.65,Fitness,Moroni
+196,10/19/2024,$9.19,Food - Snacks,Selorejo
+197,3/17/2025,$2.25,Food - Canned Goods,Jianping
+198,3/25/2025,$2.18,Office,Mingfeng
+199,9/12/2025,$2.87,Garden,Ibarra
+200,9/11/2025,$3.47,Electronics,Yerazgavors
+201,10/23/2024,$8.19,Food - Prepared Foods,Falun
+202,8/29/2025,$0.71,Crafts,Whitegate
+203,5/2/2025,$4.32,Kitchen,Dembī Dolo
+204,5/18/2025,$1.55,Food - Snacks,Bao’an
+205,12/22/2024,$3.96,Electronics,Heling
+206,1/14/2025,$1.81,Food - Freezer,Proboštov
+207,9/14/2025,$9.52,Food - Spices,Zabrze
+208,9/6/2025,$7.01,Food - Meat,Krajan
+209,9/9/2025,$7.38,Food - Condiments,Pirogovo
+210,7/7/2025,$2.05,Pets,Ōdate
+211,11/23/2024,$0.42,Fitness,Qiaochong
+212,2/13/2025,$1.74,Accessories,Spytkowice
+213,8/30/2025,$6.32,Electronics,Xinqiao
+214,8/13/2025,$7.43,Automotive,Dongfeng
+215,10/11/2025,$3.69,Safety,Flushing
+216,4/19/2025,$7.61,Health,Wodzisław Śląski
+217,12/18/2024,$7.75,Clothing - Accessories,Stroitel’
+218,12/11/2024,$3.16,Bicycles,Saddina
+219,9/14/2025,$5.68,Kitchen,Semiletka
+220,6/5/2025,$8.05,Outdoor,Reguengos de Monsaraz
+221,1/7/2025,$4.77,Kitchen,Calvário
+222,4/17/2025,$5.24,Food - Frozen Foods,Savonranta
+223,4/5/2025,$1.84,Food - Meat,Sololá
+224,1/23/2025,$6.37,Food - Meats,Shalizhai
+225,12/15/2024,$8.65,Office,Amos
+226,9/9/2025,$3.39,Food - Cooking Oils,Järfälla
+227,7/26/2025,$2.55,Food - Dairy,Lhakangtang
+228,7/19/2025,$4.82,Toys,Nambak Tengah
+229,1/11/2025,$7.92,Travel,Jaworze
+230,11/6/2024,$4.12,Food - Baking,Ampelákia
+231,6/28/2025,$1.66,Beauty,Unaí
+232,12/24/2024,$6.11,Food - Meat,Panyingkiran
+233,8/18/2025,$8.57,Food - Snacks,Oke Mesi
+234,4/22/2025,$0.78,Home,Gračec
+235,10/16/2025,$4.21,Clothing - Shirts,Dawei
+236,10/11/2025,$8.27,Wearable Tech,Balud
+237,10/16/2025,$7.41,Clothing - Dresses,Asan
+238,10/3/2025,$5.71,Food - Condiments,Savalou
+239,7/25/2025,$0.30,Art Supplies,Toledo
+240,9/23/2025,$7.03,Kitchen,Les Cèdres
+241,1/28/2025,$7.63,Accessories,Jiangpu
+242,9/24/2025,$3.47,Fitness,Leme
+243,7/14/2025,$3.55,Food - Frozen Foods,Yajiang
+244,8/30/2025,$0.50,Accessories,Tikhoretsk
+245,2/1/2025,$4.87,Kitchen,Gerelayang
+246,12/29/2024,$6.97,Outdoor,Siedleczka
+247,4/24/2025,$5.75,Gaming,Si’en
+248,4/30/2025,$3.49,Food - Snacks,Dana
+249,10/19/2024,$4.66,Food - Dairy Alternatives,Sihanoukville
+250,4/14/2025,$5.21,Food - Produce,Whitegate
+251,9/22/2025,$3.64,Home,Sutton
+252,8/14/2025,$2.01,Automotive,Kangin
+253,12/18/2024,$6.62,Audio,Vallauris
+254,5/9/2025,$5.29,Food - Condiments,Wengaingo
+255,6/14/2025,$8.93,Safety,Kebon
+256,6/1/2025,$2.44,Food - Snacks,Airmata
+257,11/3/2024,$5.29,Clothing - Footwear,Soldato-Aleksandrovskoye
+258,7/4/2025,$9.16,Toys,Alingsås
+259,8/3/2025,$9.48,Food - Snacks,Sekampung
+260,10/1/2025,$9.02,Food - Frozen,Shtip
+261,9/20/2025,$7.31,Food - Salads,Anping
+262,8/24/2025,$9.47,Food - Frozen Meals,Rafaï
+263,4/5/2025,$5.07,Food - Beverages,Kumagaya
+264,10/17/2024,$0.20,Home,Scholkine
+265,5/21/2025,$6.44,Outdoor,Corral
+266,11/23/2024,$6.48,Fitness,Matsuyama
+267,3/12/2025,$7.07,Kitchen,Sam Ngam
+268,11/25/2024,$5.84,Food - Household,Honiara
+269,9/28/2025,$8.11,Outdoor,Kuhmoinen
+270,8/15/2025,$9.38,Food - Frozen,Porirua
+271,9/11/2025,$9.54,Health,Kampungsusah
+272,8/17/2025,$4.70,Pets,Mariefred
+273,1/22/2025,$4.76,Footwear,Пласница
+274,2/28/2025,$5.28,Furniture,Rawannawi Village
+275,11/19/2024,$2.22,Fitness,Xiagang
+276,5/10/2025,$9.68,Food - Meat,Agadez
+277,6/2/2025,$1.53,Food - Beverages,Megalochórion
+278,4/24/2025,$2.68,Food - Baking,Feliciano
+279,8/14/2025,$5.37,Home,Macas
+280,9/14/2025,$7.49,Garden,Yunlu
+281,10/1/2025,$8.11,Kitchen,Urengoy
+282,3/23/2025,$5.76,Food,Yinjiang
+283,4/8/2025,$5.93,Clothing - Bottoms,Jatiklampok
+284,1/3/2025,$2.07,Photography,Wadungasri
+285,10/1/2025,$0.69,Food - Snacks,Criação Velha
+286,3/22/2025,$6.25,Pets,Tshaneni
+287,8/1/2025,$7.81,Accessories,Nganane
+288,4/7/2025,$0.98,Smart Home,Puan
+289,4/5/2025,$8.50,Outdoor,Tpig
+290,8/9/2025,$3.95,Food - Condiments,Bakıxanov
+291,5/26/2025,$2.23,Food - Frozen Foods,Pabuaran
+292,2/2/2025,$6.09,Food - Canned Goods,Groblersdal
+293,10/18/2024,$9.06,Food - Frozen Food,Leiwang
+294,2/5/2025,$9.99,Toys,Sidaraja
+295,1/31/2025,$1.85,Food - Dairy,Boniewo
+296,11/13/2024,$2.90,Food - Dairy,Pingli
+297,8/18/2025,$6.08,Clothing - Coats,Cotahuasi
+298,12/31/2024,$1.96,Outdoor,Heby
+299,1/3/2025,$1.75,Home,Kowingir
+300,11/6/2024,$3.56,Fitness,Gaxung
+301,2/23/2025,$0.65,Audio,El Zapote
+302,12/29/2024,$9.07,Food - Bakery,Bradford
+303,10/3/2025,$5.23,Garden,Lyantonde
+304,6/30/2025,$2.92,Food - Condiments,Matiompong
+305,3/17/2025,$7.07,Accessories,Gazanjyk
+306,4/24/2025,$5.71,Food - Prepared Foods,Payao
+307,3/14/2025,$9.86,Food - Snacks,Frederiksberg
+308,2/27/2025,$0.48,Outdoor,Dayanggezhuang
+309,12/26/2024,$6.33,Food - Grains,Köneürgench
+310,3/8/2025,$4.63,Kitchen,Balahovit
+311,12/13/2024,$3.36,Food - Breakfast,Toupopu
+312,10/20/2024,$8.62,Food - Nuts,Bacacay
+313,5/21/2025,$6.11,Kitchen,Sanxi
+314,3/12/2025,$1.78,Accessories,San Clemente
+315,1/15/2025,$5.89,Home Appliances,Shazi
+316,1/31/2025,$1.85,Food - Condiments,Washington
+317,12/28/2024,$1.79,Home Appliances,Garango
+318,10/27/2024,$9.18,Food - Vegetables,Dýšina
+319,10/23/2024,$8.53,Food - Pantry,Ochojno
+320,10/7/2025,$2.44,Office,Rantepang
+321,3/15/2025,$2.23,Garden,Waeng Yai
+322,6/9/2025,$1.76,Food - Bakery,Rybache
+323,10/20/2024,$5.51,Tools,Moville
+324,10/3/2025,$6.92,Office,Toulouse
+325,6/24/2025,$3.90,Kitchen,Yanling
+326,7/31/2025,$8.99,Travel,Kediren
+327,1/23/2025,$6.73,Food - Snacks,Blang Dalam
+328,4/21/2025,$3.18,Books,Acli
+329,12/3/2024,$7.92,Home Appliances,Al Badārī
+330,10/7/2025,$9.42,Outdoor,Yanqian
+331,2/13/2025,$9.49,Food - Canned Goods,Bulakbanjar
+332,6/15/2025,$3.55,Garden,Narita
+333,8/22/2025,$6.88,Kitchen,Saint-Constant
+334,8/10/2025,$8.41,Toys,Floresta
+335,5/2/2025,$4.96,Food - Fresh Produce,Comandante Luis Piedra Buena
+336,8/17/2025,$9.21,Outdoor,Kisasa
+337,8/23/2025,$6.26,Health,Kumba
+338,5/17/2025,$9.70,Crafts,Kepahiang
+339,7/15/2025,$9.41,Electronics,Laguna Limpia
+340,6/8/2025,$6.30,Kitchen,Durham
+341,11/20/2024,$3.74,Outdoor,Sallanches
+342,9/5/2025,$8.00,Food - Produce,Miðvágur
+343,3/3/2025,$5.04,Food - Beverages,Pimbalayan
+344,12/13/2024,$8.92,Food - Breakfast,Dengjia
+345,10/15/2025,$2.23,Food - Canned Goods,Kunwi
+346,10/15/2025,$9.84,Health,Zamoskvorech’ye
+347,3/16/2025,$5.76,Food - Snacks,Sigeng
+348,12/20/2024,$4.04,Food - Sauces,Casal da Serra
+349,10/7/2025,$6.37,Food - Fruits,Itabirito
+350,10/5/2025,$4.17,Electronics,Salanegara
+351,11/30/2024,$5.66,Pets,Bumba
+352,4/8/2025,$0.87,Sports,Sailaitang
+353,11/1/2024,$7.95,Pets,Dankama
+354,10/16/2025,$3.22,Kitchen,Dadong
+355,6/16/2025,$1.86,Home,Pakemitan
+356,1/6/2025,$9.76,Outdoor,Dzoraghbyur
+357,9/17/2025,$9.13,Home,Pospelikha
+358,8/27/2025,$8.64,Outdoor,Norrköping
+359,11/25/2024,$4.96,Food - Prepared Foods,Megalochórion
+360,6/11/2025,$6.68,Food - Frozen Meals,Krajan Battal
+361,11/11/2024,$6.07,Food - Condiments,Ciomas
+362,7/24/2025,$9.65,Clothing - Accessories,Cockburn Town
+363,4/2/2025,$6.98,Travel,Metapán
+364,10/19/2024,$3.16,Food - Snacks,Quimper
+365,5/8/2025,$3.75,Kitchen,Sirte
+366,4/25/2025,$5.05,Smart Home,Xujia
+367,4/17/2025,$0.86,Food - Snacks,San Jose
+368,9/27/2025,$9.25,Pets,Oni
+369,9/26/2025,$3.03,Home,Blantyre
+370,6/16/2025,$5.86,Food - Baking,Barbosa
+371,6/15/2025,$6.24,Food - Canned Goods,Tlogowetan
+372,7/13/2025,$4.41,Food - Bakery,Yantianhe
+373,7/22/2025,$6.58,Kitchen,Ixopo
+374,7/6/2025,$2.69,Food - Frozen Desserts,Rizal
+375,7/4/2025,$3.06,Garden,Trenton
+376,10/31/2024,$4.51,Health,Lélouma
+377,11/1/2024,$0.81,Toys,Kabin Buri
+378,1/8/2025,$7.90,Food - Frozen Foods,Shache
+379,6/18/2025,$9.72,Clothing - Outerwear,Motema
+380,12/23/2024,$4.73,Kitchen,Oepula
+381,5/11/2025,$1.66,Kitchen,Bancak Wetan
+382,10/31/2024,$5.65,Home,Moita
+383,10/3/2025,$1.11,Food - Frozen Vegetables,Wola Filipowska
+384,7/29/2025,$3.64,Outdoor,Shelabolikha
+385,8/13/2025,$4.16,Kitchen,Rokytne
+386,5/17/2025,$3.43,Food - Beverages,Huskvarna
+387,5/24/2025,$8.76,Health,Yunmen
+388,6/26/2025,$5.89,Food - Snacks,Kamenka
+389,6/17/2025,$3.30,Clothing - Dresses,Yunzhong
+390,3/30/2025,$6.62,Outdoor,Prochowice
+391,4/13/2025,$1.64,Kitchen,Łubnice
+392,4/10/2025,$6.41,Photography,Xinpu
+393,6/23/2025,$9.65,Food - Condiments,Borek Wielkopolski
+394,4/20/2025,$8.52,Food - Canned Goods,Cachí
+395,3/11/2025,$1.32,Sports,Vatutine
+396,5/19/2025,$3.86,Home,Luyang
+397,12/29/2024,$9.64,Outdoor,Verkhniy Rohachyk
+398,9/26/2025,$2.75,Food - Meat,Listvyanskiy
+399,7/6/2025,$2.68,Food - Meat,Utajärvi
+400,1/13/2025,$3.92,Outdoor,Baozi
+401,11/8/2024,$3.17,Home,Pelotas
+402,3/9/2025,$3.46,Clothing - Accessories,Hexi
+403,3/27/2025,$6.74,Clothing - Pants,Chatturat
+404,7/24/2025,$6.79,Kitchen,Qümong
+405,1/24/2025,$2.25,Food - Frozen Foods,Biyang
+406,10/10/2025,$5.04,Food - Condiments,Tuapse
+407,10/11/2025,$1.74,Smart Home,Hitachi-Naka
+408,3/8/2025,$6.65,Food - Frozen Vegetables,Kampungruweh
+409,6/4/2025,$7.73,Safety,Thị Trấn Quế
+410,3/22/2025,$0.63,Gaming,Mayhan
+411,10/6/2025,$8.09,Food - Grains,Guantian
+412,10/11/2025,$4.40,Kitchen,Achiras
+413,4/19/2025,$5.88,Health,Tomobe
+414,8/7/2025,$5.55,Food - Dairy,Lendava
+415,10/17/2024,$7.80,Food - Frozen Foods,Stronie
+416,2/14/2025,$7.20,Home,Jawand
+417,12/15/2024,$6.28,Kitchen,Mitrópoli
+418,9/3/2025,$2.94,Food - Sauces,Lixu
+419,3/10/2025,$0.23,Food - Sauces,Cobre
+420,8/4/2025,$10.00,Food - Breakfast,Lanos
+421,9/18/2025,$5.32,Food - Meat,Isheyevka
+422,9/24/2025,$8.74,Footwear,Lichengdao
+423,2/23/2025,$0.56,Home,Carmen
+424,4/8/2025,$5.11,Food - Frozen Foods,Vrbice
+425,11/19/2024,$7.49,Kitchen,Sadowie
+426,11/23/2024,$1.55,Food - Breakfast,Ambatondrazaka
+427,12/25/2024,$1.19,Home,Batad
+428,11/16/2024,$6.30,Food - Breakfast,Yijiang
+429,9/5/2025,$7.14,Food - Baking,Sandviken
+430,10/25/2024,$1.97,Books,Gegernoong
+431,6/17/2025,$3.40,Food - Canned Goods,Outeirô
+432,8/3/2025,$2.97,Food - Grocery,Североморск-3
+433,5/18/2025,$9.55,Home,Pyhäsalmi
+434,7/4/2025,$4.58,Beauty,Timurjaya
+435,2/26/2025,$3.67,Food - Prepared Meals,Tournavista
+436,3/3/2025,$8.53,Food - Produce,Konstantinovo
+437,8/26/2025,$1.16,Food - Snacks,Chico
+438,1/3/2025,$3.92,Audio,Tengjia
+439,12/12/2024,$8.66,Food - Canned Goods,Nässjö
+440,1/26/2025,$3.23,Home,Yishui
+441,6/18/2025,$8.57,Electronics,Butubut Norte
+442,10/10/2025,$6.01,Food - Seasonings,Wuying
+443,3/25/2025,$2.17,Clothing - Activewear,Borok
+444,12/27/2024,$8.26,Food - Meat Alternatives,Trondheim
+445,1/31/2025,$7.76,Food - Snacks,Tapilon
+446,7/5/2025,$7.31,Food - Breakfast,Palma Gil
+447,8/20/2025,$0.22,Home,Jingguan
+448,8/20/2025,$3.20,Food - Produce,Long Xuyên
+449,7/20/2025,$5.96,Kitchen,Potulando
+450,2/14/2025,$2.50,Food - Prepared Meals,Brumado
+451,4/5/2025,$1.90,Food - Frozen Vegetables,La Breita
+452,7/21/2025,$7.59,Food - Snacks,Vohipaho
+453,9/18/2025,$7.05,Outdoor,Grosuplje
+454,12/12/2024,$1.11,Fitness,Trondheim
+455,5/10/2025,$0.82,Fitness,Monte Mor
+456,10/4/2025,$3.75,Fitness,Dinititi
+457,6/6/2025,$0.09,Food - Baking Goods,Araguari
+458,9/9/2025,$3.71,Home,Yangzi
+459,5/26/2025,$5.01,Food - Frozen Foods,Povarovo
+460,10/20/2024,$6.67,Fitness,Lianhua
+461,10/8/2025,$2.64,Home,Boston
+462,7/21/2025,$1.86,Pets,Gandiaye
+463,12/12/2024,$7.71,Home,Kladruby
+464,5/3/2025,$3.24,Outdoor,Xiaomenjia
+465,1/26/2025,$5.32,Garden,Cortes
+466,5/9/2025,$6.49,Office,Waddān
+467,11/23/2024,$2.22,Food - Snacks,Sumberagung
+468,11/10/2024,$3.76,Food - Snacks,Lyubeshiv
+469,5/25/2025,$4.97,Toys,Chhātak
+470,4/10/2025,$3.33,Food - Snacks,Chatuchak
+471,3/19/2025,$7.13,Food - Canned Goods,Wonorejo
+472,2/18/2025,$8.81,Home,Otyniya
+473,12/18/2024,$5.28,Food - Sauces,Pilar
+474,2/27/2025,$9.61,Food - Condiments,Sumberjeruk
+475,2/7/2025,$9.66,Smart Home,Cajamar
+476,9/23/2025,$0.36,Food - Snacks,Chekhov
+477,1/2/2025,$9.65,Food - Desserts,Falāvarjān
+478,6/16/2025,$4.97,Toys,Tygda
+479,3/17/2025,$9.20,Food - Grains,Jindong
+480,8/4/2025,$2.74,Food - Grains,Cotovia
+481,6/12/2025,$6.57,Food,Kawakawa
+482,12/13/2024,$7.10,Home,Olutanga
+483,4/8/2025,$2.51,Food - Frozen,Candelaria
+484,9/4/2025,$4.64,Office,Sidonganti
+485,11/30/2024,$3.94,Pets,Bích Động
+486,7/8/2025,$4.45,Clothing - Shirts,Ciudad Bolívar
+487,6/27/2025,$4.07,Home,Tozkhurmato
+488,3/22/2025,$3.76,Food - Condiments,Rawson
+489,4/29/2025,$2.22,Food - Frozen Foods,Demir Hisar
+490,8/15/2025,$5.04,Audio,Dashi
+491,8/19/2025,$2.05,Fitness,Amuru
+492,5/18/2025,$2.95,Garden,Tolbazy
+493,8/8/2025,$0.00,Fitness,Martil
+494,7/22/2025,$3.55,Fitness,Kampunganyar
+495,12/5/2024,$0.13,Food - Fruits,Zhangjiafang
+496,7/15/2025,$8.83,Food - Snacks,Mbanza-Ngungu
+497,12/21/2024,$2.85,Food - Snacks,Västra Frölunda
+498,10/20/2024,$2.20,Food - Condiments,Glinojeck
+499,4/29/2025,$6.86,Food - Vegetarian,Nuwara Eliya
+500,3/14/2025,$8.59,Food - Meat,Tokuyama
+501,7/22/2025,$5.65,Food - Prepared Foods,Opařany
+502,5/5/2025,$8.36,Food - Meat,Orekhovo-Borisovo
+503,12/2/2024,$0.71,Food - Deli Meats,Miskolc
+504,8/28/2025,$7.22,Toys,Socorro
+505,12/4/2024,$1.98,Food - Snacks,Tielong
+506,3/28/2025,$4.31,Food - Bakery,Joševa
+507,10/15/2025,$6.23,Kitchen,Ailibugai
+508,4/13/2025,$4.54,Food - Snacks,Tunduma
+509,3/27/2025,$2.34,Home,Rios Frios
+510,1/20/2025,$0.10,Audio,Novovoronezh
+511,3/31/2025,$0.24,Food - Frozen Meals,Las Palmas
+512,2/21/2025,$8.45,Kitchen,Subusub
+513,8/20/2025,$4.26,Toys,Santiago dos Velhos
+514,6/5/2025,$6.97,Food - Prepared Foods,Marseille
+515,3/15/2025,$6.85,Food - Meal Kits,Depok
+516,4/22/2025,$9.49,Accessories,Tegalgede
+517,5/23/2025,$0.08,Food - Canned Goods,Kuala Lumpur
+518,3/17/2025,$8.34,Food - Bakery,Parang
+519,12/3/2024,$2.10,Kitchen,Sidi Redouane
+520,2/2/2025,$1.19,Food - Produce,Kouvola
+521,1/22/2025,$2.27,Food - Produce,Viškovci
+522,4/23/2025,$8.20,Office,Mensalong
+523,6/7/2025,$1.54,Food - Grains,Liuduzhai
+524,10/24/2024,$2.27,Clothing - Footwear,Placer
+525,11/16/2024,$4.22,Food - Snacks,Cisiec
+526,11/16/2024,$3.92,Garden,Enhtal
+527,2/9/2025,$2.53,Food - Meat,Shiliting
+528,11/1/2024,$3.91,Toys,Maroua
+529,11/27/2024,$3.38,Food - Freezer,Pringgabaya
+530,3/29/2025,$7.56,Food - Produce,Qaram Qōl
+531,10/19/2024,$8.88,Food - Condiments,Złocieniec
+532,5/15/2025,$6.25,Food - Snacks,São Francisco do Conde
+533,12/15/2024,$4.50,Office,Ayia Napa
+534,8/23/2025,$9.16,Fitness,Camden
+535,5/10/2025,$3.19,Office,Houndé
+536,1/24/2025,$0.60,Office,Tsákoi
+537,6/19/2025,$2.58,Kitchen,Gus’-Khrustal’nyy
+538,6/24/2025,$1.67,Kitchen,Voinjama
+539,6/17/2025,$1.60,Kitchen,Reforma
+540,3/31/2025,$3.53,Food - Condiments,Zlatar
+541,6/7/2025,$9.95,Automotive,Barisāl
+542,12/4/2024,$7.64,Food - Snacks,Songying
+543,5/6/2025,$1.54,Pets,Xiaomian
+544,12/14/2024,$3.03,Pets,Klau
+545,11/1/2024,$3.71,Food - Sauces,Częstochowa
+546,11/3/2024,$3.44,Home,Panjir
+547,6/17/2025,$1.53,Home,Voronkov
+548,10/4/2025,$1.18,Clothing - Outerwear,Turka
+549,8/21/2025,$6.99,Food - Frozen Meals,Kiili
+550,4/13/2025,$2.22,Food - Produce,Mang’it Shahri
+551,10/29/2024,$6.64,Pets,Hino
+552,10/23/2024,$2.51,Music,Tessalit
+553,12/28/2024,$3.69,Kitchen,Santa Cruz
+554,7/25/2025,$6.81,Food - Frozen Foods,Las Yaras
+555,9/4/2025,$1.86,Food - Beverages,Bacalan
+556,7/11/2025,$7.48,Food - Snacks,Los Charrúas
+557,1/22/2025,$6.99,Automotive,Verkhn’odniprovs’k
+558,11/14/2024,$3.19,Fitness,Prachin Buri
+559,6/12/2025,$2.71,Accessories,Luchegorsk
+560,11/29/2024,$4.24,Food - Prepared Meals,Hezuo
+561,5/16/2025,$7.30,Fitness,Phuthaditjhaba
+562,6/23/2025,$2.82,Fitness,Goubangzi
+563,4/29/2025,$3.23,Food - Frozen Foods,Akhtarīn
+564,5/17/2025,$8.63,Food - Seafood,Ihuari
+565,6/11/2025,$1.89,Food - Dressings,Singa
+566,4/18/2025,$8.43,Food - Breakfast,Nishiwaki
+567,3/17/2025,$7.89,Fitness,Fantan
+568,1/23/2025,$2.84,Food - Condiments,Hagonoy
+569,1/16/2025,$4.65,Food - Condiments,Vratsa
+570,4/30/2025,$6.57,Food - Snacks,Demerval Lobão
+571,12/1/2024,$4.45,Tools,Padre Paraíso
+572,3/21/2025,$7.75,Food - Prepared Foods,Tongyuanpu
+573,12/30/2024,$2.58,Kitchen,Wakimachi
+574,11/18/2024,$5.06,Food - Spices,Herīs
+575,8/9/2025,$5.93,Health,Al Wāsiţah
+576,9/21/2025,$9.10,Kitchen,Itapicuru
+577,11/4/2024,$1.37,Electronics,Gyumri
+578,5/8/2025,$9.43,Food - Beverages,Qinling Jieban
+579,7/5/2025,$3.14,Clothing,Bangui
+580,9/4/2025,$0.33,Fitness,Nice
+581,7/2/2025,$2.40,Food - Frozen Foods,Kulia Village
+582,1/20/2025,$1.39,Food - Beverages,Blumenau
+583,5/24/2025,$9.61,Kitchen,Phra Pradaeng
+584,6/16/2025,$5.34,Garden,Vodnyy
+585,11/3/2024,$1.73,Toys,Yenangyaung
+586,7/12/2025,$5.48,Home,Carcassonne
+587,2/10/2025,$7.41,Food - Breakfast,Cabannungan Second
+588,12/12/2024,$9.78,Food - Condiments,Várzea Grande
+589,2/20/2025,$8.50,Food - Salad Toppings,Borzechów
+590,3/12/2025,$6.25,Health,Musan-ŭp
+591,2/11/2025,$2.03,Food - Snacks,Panghadangan
+592,2/7/2025,$2.91,Automotive,Żoliborz
+593,2/13/2025,$7.60,Clothing - Activewear,Ramat Gan
+594,3/28/2025,$3.55,Food - Frozen Foods,Boyeros
+595,11/23/2024,$3.13,Kitchen,Kuching
+596,9/9/2025,$1.14,Food - Snacks,Konibodom
+597,4/12/2025,$1.44,Food - Canned Goods,Hebu
+598,4/13/2025,$0.38,Electronics,Trail
+599,10/20/2024,$8.99,Food,Caen
+600,2/23/2025,$8.53,Pets,Quilmes
+601,10/14/2025,$0.64,Kitchen,Pandi
+602,10/4/2025,$0.70,Outdoor,Petit Valley
+603,11/14/2024,$9.44,Clothing - Outerwear,Imrīsh
+604,11/29/2024,$2.84,Clothing - Bottoms,Kaizuka
+605,4/5/2025,$1.78,Food - Cereals,Kwolla
+606,1/24/2025,$1.59,Garden,Litian
+607,11/24/2024,$9.79,Food - Condiments,Hīt
+608,11/27/2024,$8.57,Outdoor,Muesanaik
+609,7/19/2025,$2.41,Photography,Ma‘lūlā
+610,9/11/2025,$2.38,Fitness,Duncans
+611,4/6/2025,$8.21,Food - Frozen Foods,Villa Santa Rita
+612,1/29/2025,$5.31,Food - Snacks,Boljoon
+613,11/19/2024,$8.86,Home,Gilowice
+614,10/30/2024,$8.12,Food - Snacks,Zakamensk
+615,8/22/2025,$2.76,Crafts,Gracias
+616,5/25/2025,$7.07,Food - Seafood,Horana South
+617,10/13/2025,$9.52,Bathroom,Panyarang
+618,8/6/2025,$5.52,Food - Baking Goods,Rostov-na-Donu
+619,6/18/2025,$3.30,Home,Liuhe
+620,11/29/2024,$3.45,Bicycles,Trollhättan
+621,4/5/2025,$7.04,Food - Condiments,Suphan Buri
+622,10/4/2025,$4.68,Food - Grains,Shanhou
+623,7/2/2025,$9.20,Food - Produce,Bombarral
+624,4/28/2025,$4.95,Food - Vegetables,Shijing
+625,1/7/2025,$0.71,Food - Nuts,Igbaras
+626,7/20/2025,$0.50,Home,Mukacheve
+627,9/23/2025,$9.39,Kitchen,Baculongan
+628,2/24/2025,$6.18,Food - Breakfast,Napanee Downtown
+629,10/16/2025,$1.68,Home,Shāhīn Shahr
+630,12/31/2024,$1.48,Garden,Łukowa
+631,5/27/2025,$1.93,Garden,Padurung
+632,11/23/2024,$7.54,Food - Dairy,Puyan
+633,10/29/2024,$5.66,Beauty,Mafang
+634,7/24/2025,$7.85,Kitchen,Chalandrítsa
+635,1/19/2025,$6.23,Food - Bakery,Põltsamaa
+636,4/14/2025,$6.63,Storage,Betulia
+637,2/15/2025,$0.61,Food - Meat,Grammatikó
+638,6/22/2025,$0.15,Food - Cooking Kits,Puerto Rico
+639,10/1/2025,$8.66,Food - Prepared Meals,Ngrejo
+640,11/17/2024,$4.29,Clothing - Bottoms,Nueva Loja
+641,1/1/2025,$8.58,Health,Yartsevo
+642,3/18/2025,$0.75,Outdoor,Taytay
+643,12/27/2024,$5.48,Food - Bakery,Lisieux
+644,11/27/2024,$2.36,Clothing,Chengyang
+645,4/30/2025,$6.54,Food - Spices,Ciénega
+646,8/20/2025,$9.17,Clothing - Shirts,Murygino
+647,8/3/2025,$1.66,Food - Condiments,Liren
+648,2/7/2025,$9.27,Food - Baking,Strawberry Hills
+649,3/6/2025,$2.71,Outdoor,Mabugang
+650,4/22/2025,$2.45,Fitness,Gondanglegi Wetan
+651,10/20/2024,$4.67,Clothing,Gobernador Ingeniero Valentín Virasoro
+652,10/11/2025,$6.58,Food - Produce,Kastornoye
+653,9/5/2025,$1.96,Outdoor,Kut Chap
+654,3/10/2025,$7.40,Toys,Congas
+655,8/1/2025,$6.58,Outdoor,Punta Hermosa
+656,9/12/2025,$2.24,Accessories,Rungis
+657,4/24/2025,$3.14,Food - Nut Butters,Lipahan
+658,2/13/2025,$8.51,Clothing - Footwear,Sypniewo
+659,12/14/2024,$4.43,Food - Dips,Taiping
+660,12/6/2024,$6.11,Fitness,Azogues
+661,5/17/2025,$0.68,Kitchen,Jiangzhou
+662,4/7/2025,$5.52,Home,Brondong
+663,6/29/2025,$0.29,Food - Seasonings,Coaticook
+664,12/20/2024,$6.24,Smart Home,Ritchie
+665,9/15/2025,$2.97,Food - Frozen Meals,Parada de Pinhão
+666,5/18/2025,$4.14,Home,Lugait
+667,3/21/2025,$3.43,Home,Yuwan
+668,7/23/2025,$9.71,Food - Breakfast,Kuzhu
+669,3/24/2025,$9.22,Food - Frozen Foods,Forquilhinha
+670,11/24/2024,$2.62,Audio,Funan Chengguanzhen
+671,2/22/2025,$6.48,Smart Home,Tando Jām
+672,11/19/2024,$2.43,Food - Frozen Foods,Fort-de-France
+673,9/25/2025,$2.66,Food - Condiments,Mandala
+674,2/7/2025,$9.78,Food - Condiments,Pingfeng
+675,11/23/2024,$2.91,Food - Dairy Alternatives,Mananara
+676,10/12/2025,$8.82,Food - Sides,Xinchong
+677,8/24/2025,$2.57,Home,Cigarogol
+678,12/10/2024,$0.24,Garden,Mutum
+679,8/3/2025,$0.92,Food - Canned Goods,Šoštanj
+680,7/18/2025,$2.58,Outdoor,Yelizavetinskaya
+681,8/19/2025,$9.11,Food - Snacks,Tunal
+682,10/24/2024,$0.13,Gaming,San Ramon
+683,9/20/2025,$7.02,Food - Dairy,Mutoko
+684,8/25/2025,$8.59,Food - Vegetables,Tongren
+685,3/19/2025,$9.04,Food - Baking,Ayteke Bi
+686,10/27/2024,$5.55,Food - Produce,Krajan Keboromo
+687,10/30/2024,$2.09,Outdoor,Maracaibo
+688,3/4/2025,$2.71,Audio,Dian-ay
+689,1/30/2025,$6.77,Food - Dairy,Garagoa
+690,11/27/2024,$0.14,Pets,Đồi Ngô
+691,4/14/2025,$6.48,Food - Snacks,Acarigua
+692,6/21/2025,$3.27,Clothing - Dresses,Cacocum
+693,3/26/2025,$4.82,Food - Freezer,Lagkadás
+694,2/3/2025,$5.73,Health,Chadiza
+695,1/15/2025,$0.90,Kitchen,Xudat
+696,11/29/2024,$0.05,Computers,San Pedro Apartado
+697,1/9/2025,$0.58,Toys,Blumenau
+698,8/14/2025,$2.57,Accessories,Qingu
+699,12/11/2024,$7.35,Food - Canned Goods,Quartier Militaire
+700,6/26/2025,$8.61,Kitchen,Shuangshipu
+701,5/31/2025,$2.72,Travel,Fuding
+702,6/24/2025,$1.23,Food - Meat,Nankai
+703,7/13/2025,$3.35,Kitchen,Chilecito
+704,12/10/2024,$2.66,Food - Salads,Uppsala
+705,6/15/2025,$5.09,Food - Meal Kits,Sydney
+706,11/23/2024,$0.15,Health,Gresik
+707,8/11/2025,$2.87,Food - Frozen Meals,Parelhas
+708,9/6/2025,$1.09,Pets,Jalaud
+709,6/24/2025,$5.91,Books,Ichinoseki
+710,2/6/2025,$9.72,Food - Condiments,Deba Habe
+711,8/31/2025,$7.90,Kitchen,Zaslawye
+712,4/15/2025,$7.60,Toys,Seka
+713,2/15/2025,$7.74,Food - Salads,Dashuipo
+714,11/24/2024,$2.62,Clothing - Footwear,Lagoaça
+715,5/23/2025,$7.12,Outdoor,Lengor
+716,10/5/2025,$1.61,Food - Snacks,Uruguaiana
+717,2/26/2025,$3.66,Home,Niedzica
+718,9/4/2025,$4.34,Beauty,Itsukaichi
+719,11/8/2024,$0.95,Food - Soups,Nashville
+720,7/31/2025,$8.17,Food - Produce,Jönköping
+721,3/7/2025,$3.94,Fitness,Luokeng
+722,2/12/2025,$4.51,Electronics,Zhemtala
+723,11/15/2024,$3.87,Photography,Sezures
+724,12/28/2024,$9.35,Food - Sauces,Gareba
+725,10/6/2025,$4.53,Food - Breakfast,Era
+726,4/19/2025,$8.53,Food - Breakfast,Minneapolis
+727,6/15/2025,$2.15,Food - Deli,Wurigelebur
+728,1/8/2025,$3.32,Photography,Boavista
+729,4/25/2025,$4.00,Toys,Goght’
+730,3/15/2025,$7.65,Food - Meat,Bungkulan
+731,12/11/2024,$0.69,Kitchen,Lahān
+732,9/10/2025,$4.19,Fitness,Umuarama
+733,12/19/2024,$7.95,Travel,Del Valle
+734,4/6/2025,$6.80,Computers,Gračanica
+735,10/15/2025,$4.24,Gaming,Katwijk
+736,12/14/2024,$3.05,Food - Jams & Jellies,Chaviña
+737,2/1/2025,$4.40,Kitchen,Sulo
+738,12/12/2024,$5.70,Food - Produce,San Marcos
+739,9/24/2025,$6.53,Food - Frozen Desserts,Ciakar
+740,7/29/2025,$0.81,Food - Grains,Midland
+741,8/25/2025,$1.60,Food - Snacks,Maicao
+742,3/20/2025,$1.72,Outdoor,Kołbaskowo
+743,11/8/2024,$8.94,Food - Beverages,Huainan
+744,1/24/2025,$9.71,Electronics,Gujō
+745,12/3/2024,$5.04,Toys,Malangwa
+746,1/15/2025,$8.26,Clothing - Shoes,Bonthe
+747,8/5/2025,$8.73,Food - Household,Negeriagung
+748,9/20/2025,$6.61,Food - Condiments,Pamupukan
+749,11/6/2024,$5.79,Food - Snacks,Telêmaco Borba
+750,6/11/2025,$9.88,Travel,Zhongshanmen
+751,12/26/2024,$9.61,Audio,Serrinha
+752,5/23/2025,$1.63,Clothing - Activewear,Sidomulyo
+753,8/31/2025,$7.24,Books,Bobigny
+754,12/25/2024,$9.43,Food - Produce,Yingpu
+755,10/13/2025,$5.28,Home,Lumbatan
+756,11/26/2024,$3.24,Food - Breakfast,Az̧ Z̧alī‘ah
+757,9/1/2025,$2.99,Kitchen,Monção
+758,7/28/2025,$9.74,Kitchen,Curridabat
+759,8/14/2025,$7.44,Food - Produce,Heyu
+760,5/18/2025,$3.17,Food - Meat,Xaçmaz
+761,10/22/2024,$3.09,Outdoor,Stari Lec
+762,2/8/2025,$1.24,Pets,Tralee
+763,5/3/2025,$1.54,Food - Beverages,Longcheng
+764,10/6/2025,$3.33,Food - Dairy,Sijiqing
+765,2/22/2025,$7.82,Food - Bakery,Klenak
+766,6/6/2025,$3.15,Food - Canned Goods,Wilczyce
+767,11/27/2024,$3.95,Food - Frozen Foods,Jetafe
+768,4/7/2025,$8.05,Food - Bakery,Bangkok
+769,11/24/2024,$6.49,Kitchen,Norrtälje
+770,5/11/2025,$6.70,Food - Condiments,Janowice
+771,8/1/2025,$6.91,Food - Baking Goods,Ciranca Satu
+772,9/9/2025,$4.71,Smart Home,Santa Luzia
+773,12/28/2024,$3.41,Food - Prepared Foods,Stapleford
+774,3/9/2025,$8.69,Kitchen,pamas
+775,7/28/2025,$7.21,Food - Dairy,Beixiaoying
+776,4/7/2025,$0.59,Pets,Grojec
+777,11/9/2024,$2.52,Food - Frozen Foods,Ambatondrazaka
+778,1/6/2025,$4.61,Food - Beverages,Bedayu
+779,12/9/2024,$6.09,Food - Baking,Bragança Paulista
+780,6/9/2025,$4.80,Food - Breakfast,Newark
+781,2/2/2025,$1.52,Food - Salads,Visoko
+782,5/9/2025,$5.75,Clothing - Bottoms,Tiantang
+783,1/8/2025,$3.44,Food - Baking,Zákupy
+784,9/15/2025,$6.63,Food - Salads,Paris La Défense
+785,9/19/2025,$9.61,Food - Condiments,Mangaran
+786,9/5/2025,$9.12,Kitchen,Ekibastuz
+787,8/9/2025,$3.69,Food - Produce,La Carlota
+788,1/22/2025,$1.87,Home,Yushan
+789,9/1/2025,$5.64,Clothing,Mapulo
+790,4/26/2025,$2.94,Food - Condiments,Santa Rosa
+791,1/3/2025,$7.47,Food - Snacks,Las Mesas
+792,3/19/2025,$8.78,Food - Soups,Pingyang
+793,5/28/2025,$3.12,Food - Breakfast,Philadelphia
+794,5/31/2025,$1.68,Food - Bakery,Tyukalinsk
+795,3/19/2025,$2.20,Kitchen,Baicaogou
+796,2/8/2025,$8.26,Kitchen,Panggung
+797,2/20/2025,$9.03,Accessories,Kieta
+798,3/5/2025,$1.09,Food - Condiments,Xinyi
+799,10/15/2025,$1.08,Food - Snacks,Xiangshi
+800,4/18/2025,$5.03,Food - Dairy,Oehala
+801,10/4/2025,$7.80,Health,Probolinggo
+802,10/30/2024,$9.46,Office,Salanegara
+803,11/2/2024,$7.68,Food - Oils & Vinegars,Majan
+804,3/15/2025,$8.53,Food - Breakfast,Bogandinskiy
+805,2/28/2025,$2.81,Garden,Lingdi
+806,2/8/2025,$9.63,Clothing - Bottoms,Megalochórion
+807,5/24/2025,$6.04,Food - Bakery,Ramotswa
+808,9/29/2025,$0.09,Food - Canned Soups,Tuopu
+809,3/27/2025,$0.85,Food - Baking & Cooking,Rennes
+810,2/16/2025,$8.36,Food - Snacks,Hongxing
+811,2/20/2025,$8.25,Pets,Idkū
+812,5/26/2025,$7.94,Garden,Yoshkar-Ola
+813,9/8/2025,$7.00,Food - Snacks,Nyamanari
+814,3/28/2025,$0.75,Kitchen,Rodhítsa
+815,5/13/2025,$9.20,Food - Snacks,Ziyang
+816,11/29/2024,$7.51,Kitchen,Xiyang
+817,2/20/2025,$2.23,Toys,Aija
+818,6/15/2025,$9.74,Clothing - Swimwear,Taiyuan
+819,3/1/2025,$1.55,Food - Deli,Mladá Boleslav
+820,12/24/2024,$4.46,Automotive,Dvurechensk
+821,2/26/2025,$6.31,Outdoor,Soisy-sous-Montmorency
+822,12/26/2024,$8.28,Food - Snacks,Ţammūn
+823,6/18/2025,$6.08,Food - Grains,Kajuru
+824,3/24/2025,$2.12,Kitchen,Hongsung
+825,5/17/2025,$6.99,Food - Canned Goods,Melres
+826,9/8/2025,$4.18,Food - Grains,Mantalongon
+827,12/17/2024,$1.97,Home Security,Shifan
+828,11/13/2024,$10.00,Kitchen,Baiquan
+829,7/4/2025,$6.92,Food - Produce,Nynäshamn
+830,6/7/2025,$9.84,Fitness,Zhaitou
+831,9/29/2025,$7.50,Audio,Lidköping
+832,10/24/2024,$9.79,Accessories,Penamacor
+833,7/14/2025,$6.90,Food - Condiments,Ristinummi
+834,12/28/2024,$1.59,Food - Baking,Fort Worth
+835,8/28/2025,$6.87,Bicycles,Lameiras
+836,2/9/2025,$0.66,Electronics,San Bernardo
+837,9/23/2025,$0.63,Food - Seasonings,Cabiao
+838,10/19/2024,$8.91,Beauty,Gävle
+839,12/29/2024,$5.69,Food - Meat,Eadestown
+840,7/1/2025,$9.29,Food - Snacks,Wissembourg
+841,3/1/2025,$1.39,Food - Frozen,Strohonivka
+842,10/19/2024,$7.12,Smart Home,Itaberaí
+843,10/6/2025,$7.15,Health,Granada
+844,3/1/2025,$8.57,Home,Al ‘Azīzīyah
+845,8/16/2025,$1.09,Food - Bakery,Florida
+846,4/26/2025,$4.46,Garden,Pau
+847,3/19/2025,$5.30,Food - Frozen Meals,Cube
+848,7/3/2025,$9.73,Food - Condiments,Imeni Zhelyabova
+849,1/31/2025,$4.77,Outdoor,Eskilstuna
+850,5/27/2025,$1.86,Food - Snacks,Bataiporã
+851,8/26/2025,$1.69,Food - Dairy,Goiânia
+852,3/2/2025,$8.02,Home,Karangsumber
+853,2/9/2025,$7.15,Food - Seasonings,Jieheshi
+854,4/18/2025,$6.16,Food - Frozen Foods,Francisco Villa
+855,3/15/2025,$5.24,Pets,Changgou
+856,7/3/2025,$9.93,Garden,Lincheng
+857,10/22/2024,$2.41,Food - Baking & Cooking,Amberd
+858,3/31/2025,$6.87,Food - Salads,Sūq Sibāḩ
+859,11/10/2024,$3.74,Food - Snacks,Geta
+860,8/17/2025,$4.67,Food - Breakfast,Degan
+861,11/23/2024,$4.91,Home,Daqingshan
+862,6/4/2025,$2.67,Kitchen,Siemkowice
+863,3/19/2025,$6.83,Health,Albany
+864,4/9/2025,$3.49,Home Security,Januária
+865,8/5/2025,$6.19,Kitchen,Chachagüí
+866,9/30/2025,$7.90,Kitchen,Krasnyy Lyman
+867,10/1/2025,$8.47,Health,Panognawan
+868,6/26/2025,$3.45,Health,Tekstil’shchiki
+869,6/17/2025,$6.28,Home,Zborište
+870,12/15/2024,$6.62,Food - Frozen Meals,Karkkila
+871,12/26/2024,$2.57,Kitchen,Quintas
+872,3/20/2025,$9.22,Food - Condiments,Shashemenē
+873,11/24/2024,$5.80,Home,Donskoy
+874,12/5/2024,$8.92,Food - Dairy,Ituiutaba
+875,5/18/2025,$6.27,Audio,Staraya Russa
+876,10/12/2025,$8.84,Electronics,Villa Castelli
+877,3/1/2025,$0.72,Outdoor,Bandar ‘Abbās
+878,11/13/2024,$6.97,Home,Ḩakamā
+879,2/10/2025,$0.63,Food - Snacks,Mrganush
+880,10/30/2024,$7.55,Garden,Lenger
+881,8/7/2025,$2.72,Food - Fresh Produce,Ekibastuz
+882,5/14/2025,$6.14,Kitchen,Tinumpuk
+883,3/17/2025,$9.71,Food - Snacks,Huangyuan Chengguanzhen
+884,9/12/2025,$4.81,Food - Breakfast,Oklahoma City
+885,9/25/2025,$7.67,Food - Snacks,Cibeureum
+886,4/4/2025,$2.11,Garden,Urkarakh
+887,11/14/2024,$6.10,Music,Palencia
+888,6/23/2025,$8.00,Footwear,Pagelaran
+889,5/9/2025,$9.70,Safety,San Juan de Dios
+890,8/9/2025,$8.27,Food - Nuts,Kaduengang
+891,3/5/2025,$0.03,Kitchen,Datuan
+892,5/30/2025,$5.57,Travel,Samsan
+893,2/20/2025,$6.87,Food - Beverages,Yangxunqiao
+894,3/2/2025,$2.05,Outdoor,Nordeste
+895,12/29/2024,$0.02,Electronics,Dayou
+896,8/14/2025,$5.33,Food - Condiments,Dzüünharaa
+897,11/13/2024,$5.18,Outdoor,Mobile
+898,10/21/2024,$3.28,Office,Dalkey
+899,1/27/2025,$0.01,Food,Matsumoto
+900,11/16/2024,$0.40,Food - Salads,Fangli
+901,3/18/2025,$7.57,Food - Canned Goods,Batutulis
+902,7/2/2025,$7.38,Food - Baking,Yelyzavethradka
+903,7/22/2025,$6.30,Fitness,Gashua
+904,4/19/2025,$0.95,Gaming,Chengzi
+905,9/26/2025,$4.61,Photography,Vällingby
+906,8/30/2025,$0.11,Kitchen,Paragominas
+907,12/6/2024,$0.80,Food - Condiments,Jbaïl
+908,4/28/2025,$7.19,Health,Ganné Tiqwa
+909,9/10/2025,$0.56,Clothing - Tops,Boudinar
+910,11/24/2024,$2.36,Clothing - Bags,Bogovarovo
+911,2/14/2025,$5.40,Travel,Zhuoshui
+912,8/1/2025,$0.90,Kitchen,Horní Jelení
+913,10/26/2024,$0.06,Food - Baking,Huancheng
+914,12/19/2024,$1.77,Food - Dairy Alternatives,Nizhnepavlovka
+915,7/27/2025,$2.01,Food - Beverages,Chak
+916,5/28/2025,$8.73,Clothing - Shirts,Samokov
+917,8/25/2025,$7.51,Beauty,El Doncello
+918,7/20/2025,$3.05,Home,Shuangjing
+919,4/8/2025,$6.68,Clothing - Accessories,Teculután
+920,8/13/2025,$8.57,Food - Soups,Taung
+921,7/11/2025,$6.72,Bicycles,Tanenofunan
+922,7/16/2025,$0.84,Clothing - Outerwear,Lesnoy
+923,1/18/2025,$8.01,Food - Condiments,Lomma
+924,5/29/2025,$3.06,Outdoor,London
+925,7/1/2025,$4.15,Food - Spices,Shabqadar
+926,12/5/2024,$6.54,Crafts,Magallanes
+927,6/22/2025,$7.96,Food - Snacks,Longzui
+928,5/26/2025,$3.32,Food - Condiments,Dingbao
+929,8/14/2025,$2.66,Office,Bęczarka
+930,10/5/2025,$6.52,Home,Germiston
+931,11/8/2024,$5.72,Clothing - Tops,Ozërsk
+932,3/18/2025,$0.14,Kitchen,Huitán
+933,2/4/2025,$8.71,Outdoor,Amuntai
+934,12/9/2024,$2.90,Outdoor,Enhtal
+935,6/22/2025,$2.71,Outdoor,Columbeira
+936,4/4/2025,$1.02,Garden,Mohammedia
+937,11/22/2024,$4.86,Food - Breakfast,Huandiqiao
+938,2/3/2025,$7.12,Home,Santiago dos Velhos
+939,5/27/2025,$9.44,Food - Frozen Food,Mali Iđoš
+940,1/30/2025,$5.59,Clothing - Bottoms,Volodarsk
+941,2/21/2025,$4.54,Food - Snacks,Tagkawayan Sabang
+942,7/17/2025,$8.74,Food - Grains,Cambita Garabitos
+943,5/31/2025,$4.54,Food - Snacks,La Troncal
+944,10/7/2025,$6.96,Food - Sauces,Langres
+945,6/30/2025,$9.82,Food - Condiments,Antrukan
+946,5/21/2025,$1.36,Automotive,Si Ma Cai
+947,1/20/2025,$5.38,Kitchen,Dimitrov
+948,4/20/2025,$7.37,Pets,Piñahan
+949,9/13/2025,$9.30,Food - Condiments,Xiwu
+950,7/15/2025,$0.32,Outdoor,Baie-Comeau
+951,12/26/2024,$4.63,Garden,Dąbie
+952,8/27/2025,$3.16,Audio,Xilin
+953,10/24/2024,$0.24,Food - Canned Goods,Kashihara-shi
+954,1/5/2025,$2.84,Food - Condiments,Zhirnovsk
+955,3/21/2025,$0.61,Electronics,Creil
+956,1/22/2025,$3.66,Pets,Santa Marta de Penaguião
+957,6/13/2025,$6.92,Home,Jingxi
+958,5/16/2025,$0.35,Accessories,Kitahiroshima
+959,8/7/2025,$4.94,Food - Baking,Drochia
+960,10/27/2024,$2.20,Food - Dressing,Blaye
+961,5/30/2025,$0.56,Food - Snacks,Gandi
+962,8/28/2025,$5.76,Toys,Ma Đa Gui
+963,6/14/2025,$5.64,Pets,Namangan
+964,3/16/2025,$7.65,Clothing - Bottoms,Jeding
+965,2/26/2025,$4.52,Home,Binalbagan
+966,2/22/2025,$2.14,Food - Canned Goods,Cerquilho
+967,6/14/2025,$9.25,Art Supplies,Port Area
+968,3/30/2025,$5.92,Home,New Orleans
+969,12/2/2024,$3.36,Clothing - Tops,Kulautuva
+970,9/25/2025,$0.61,Food - Breakfast,Madaoua
+971,10/20/2024,$1.45,Food - Oils & Vinegars,Shicha
+972,11/28/2024,$8.41,Food - Beverages,Bueng Kum
+973,6/24/2025,$5.13,Food - Snacks,Nato
+974,12/11/2024,$9.53,Food - Canned Goods,Bilhó
+975,5/29/2025,$8.70,Food - Frozen,Nongba
+976,1/17/2025,$7.19,Photography,Laleng
+977,3/14/2025,$8.21,Food - Bakery,Tugulym
+978,12/15/2024,$3.20,Food - Prepared Foods,Banjar Asahduren
+979,10/5/2025,$1.47,Health,Madagali
+980,2/15/2025,$3.44,Fitness,Toulouse
+981,2/24/2025,$9.34,Outdoor,Villa Nueva
+982,5/28/2025,$0.72,Health,Hikone
+983,7/10/2025,$7.89,Food - Snacks,Góra
+984,1/11/2025,$5.70,Toys,Trelleborg
+985,4/21/2025,$1.17,Food - Snacks,Khorol
+986,4/7/2025,$3.01,Food - Condiments,Qorashina
+987,1/23/2025,$5.34,Food - Salads,Sunne
+988,9/11/2025,$3.30,Food - Soups,Lop
+989,1/23/2025,$3.94,Home,Karanggeneng
+990,4/30/2025,$1.77,Kitchen,Mons
+991,12/28/2024,$3.26,Toys,Fulong
+992,12/11/2024,$2.35,Food - Frozen Foods,Nizhnedevitsk
+993,6/16/2025,$7.41,Pets,Oslo
+994,7/8/2025,$2.61,Beauty,Pedro García
+995,1/6/2025,$4.59,Clothing - Shoes,Gabahan
+996,12/30/2024,$7.02,Food - Canned Goods,Bhairab Bāzār
+997,5/10/2025,$2.85,Food - Vegetables,Lingion
+998,2/28/2025,$9.79,Food - Frozen Foods,Oleksandriya
+999,10/4/2025,$9.33,Office,Makurdi
+1000,12/9/2024,$7.67,Food - Snacks,Ijuí

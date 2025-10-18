@@ -1,0 +1,1001 @@
+id_cliente,fecha_compra,monto_compra,categoria_producto,sucursal,dias_desde_ultima_compra
+1,2025-03-10,767.0,Electronics,Shaft,216
+2,2025-04-22,214.0,Health,Gaowu,173
+3,2025-05-25,188.0,Accessories,Pŭrvomaytsi,140
+4,2025-05-01,666.0,Food - Snacks,Cirangkong,164
+5,2025-03-06,211.0,Home,Miras,220
+6,2025-03-22,557.0,Home,Miami Beach,204
+7,2025-07-27,921.0,Food - Meat,Daba,77
+8,2025-09-04,893.0,Food - Prepared Foods,Morangis,38
+9,2025-07-22,681.0,Food - Spices,Hezhai,82
+10,2025-05-15,215.0,Food - Meat,Voloshka,150
+11,2024-11-29,497.43243243243245,Food - Snacks,Dresi Wetan,317
+12,2025-07-10,389.0,Food - Baking,Luotuo,94
+13,2024-12-03,303.0,Toys,Kalmar,313
+14,2025-05-20,327.0,Food - Bakery,Carmelo,145
+15,2025-09-26,220.0,Food - Nuts,Stende,16
+16,2024-12-24,301.0,Audio,Palmas de Monte Alto,292
+17,2025-07-07,413.0,Food - Canned Goods,São Sebastião do Caí,97
+18,2024-12-20,246.0,Food - Produce,Badu,296
+19,2024-12-28,545.0,Kitchen,Fenoarivo Be,288
+20,2025-07-11,311.0,Food - Bakery,Ban Houakhoua,93
+21,2025-05-17,337.0,Food - Frozen Meals,Baicheng,148
+22,2025-02-10,774.0,Electronics,Colón,244
+23,2025-05-11,802.0,Food - Breakfast,Góra,154
+24,2024-11-11,354.0,Clothing - Footwear,Borovskiy,335
+25,2025-02-06,174.0,Outdoor,Corbeil-Essonnes,248
+26,2025-02-18,330.0,Electronics,Gimbi,236
+27,2025-01-10,947.0,Pets,Newbiggin,275
+28,2025-01-25,833.0,Clothing - Dresses,Lakshmīpur,260
+29,2025-03-19,36.0,Food - Bakery,Chengzhai,207
+30,2024-12-26,707.0,Gaming,Lorino,290
+31,2025-10-09,92.0,Music,Norak,3
+32,2025-06-11,176.0,Food - Dairy,Udon Thani,123
+33,2025-01-10,705.0,Food - Grains,Xinquan,275
+34,2025-09-01,747.0,Food - Frozen Vegetables,Sampacho,41
+35,2024-10-25,788.0,Kitchen,Mirów,352
+36,2025-03-24,883.0,Outdoor,Ganting,202
+37,2024-12-14,479.0,Food - Condiments,Paris 10,302
+38,2025-02-12,567.0,Accessories,Nova Granada,242
+39,2025-02-20,233.0,Accessories,Cilentung,234
+40,2024-11-19,869.0,Food - Cheese,Porsgrunn,327
+41,2025-04-08,591.0,Audio,Paris 15,187
+42,2025-05-09,691.0,Outdoor,Sentul,156
+43,2025-07-05,731.0,Kitchen,Piñahan,99
+44,2025-08-17,150.0,Food - Grains,Ocho Rios,56
+45,2025-07-24,512.0,Clothing - Tops,Ramotswa,80
+46,2025-10-15,617.0,Food - Breakfast,Montauban,-3
+47,2025-03-17,685.0,Food - Frozen Foods,Norak,209
+48,2025-01-13,926.0,Travel,Varge Mondar,272
+49,2025-03-06,23.0,Outdoor,La Esperanza,220
+50,2025-02-27,693.0,Toys,Markaz-e Ḩukūmat-e Darwēshān,227
+51,2025-03-04,286.0,Clothing,Tianjiazhai,222
+52,2025-03-18,355.0,Food - Frozen Foods,Kaum,208
+53,2025-06-17,355.0,Food - Grains,Le Kremlin-Bicêtre,117
+54,2025-07-25,646.0,Automotive,Ambato Boeny,79
+55,2024-10-26,785.0,Outdoor,Daping,351
+56,2025-01-15,422.0,Food - Oils,Stod,270
+57,2025-05-27,931.0,Food - Prepared Meals,Shanghe,138
+58,2025-10-04,359.0,Clothing - Accessories,Faleula,8
+59,2024-12-15,394.0,Food - Nuts,Cruzeiro,301
+60,2025-08-28,271.0,Food - Breakfast,Datartua,45
+61,2025-07-26,223.0,Food - Snacks,Burgaltay,78
+62,2024-12-24,107.0,Food - Cooking Oil,Kinlough,292
+63,2024-11-14,790.0,Tools,Francisco Villa,332
+64,2025-05-25,631.0,Clothing - Outerwear,Bouabout,140
+65,2025-07-20,72.0,Food - Prepared Foods,Odolena Voda,84
+66,2025-01-30,50.0,Food - Beverages,Karanglincak,255
+67,2024-12-19,9.0,Food - Confectionery,Nakama,297
+68,2025-06-25,473.0,Kitchen,Kotlyarevskaya,109
+69,2025-05-18,57.0,Kitchen,Zhuli,147
+70,2024-10-26,152.0,Food - Salads,Donskoy,351
+71,2024-12-16,721.0,Food - Dips,Uppsala,300
+72,2025-01-24,862.0,Pets,Citeguh,261
+73,2025-01-24,639.0,Pets,Sukolilo,261
+74,2025-01-14,103.0,Fitness,Kasui,271
+75,2025-09-22,777.0,Food - Pasta,Xiaogang,20
+76,2025-05-08,322.0,Sports,Abū Qalqal,157
+77,2025-04-05,249.0,Food - Condiments,Patos Fshat,190
+78,2024-11-29,282.0,Kitchen,Liješnica,317
+79,2024-12-21,825.0,Kitchen,Pueblo Nuevo,295
+80,2024-12-25,706.0,Health,Long Layu,291
+81,2025-01-07,330.0,Food - Salads,Al Qaţn,278
+82,2025-09-15,106.0,Food - Meats,Jevišovice,27
+83,2025-04-20,304.0,Pets,Changyuan,175
+84,2025-10-16,930.0,Clothing,Fufang,-4
+85,2024-12-22,429.0,Food - Snacks,Yazykovo,294
+86,2025-06-01,551.0,Automotive,Al Ḩajar al Aswad,133
+87,2025-06-22,234.0,Clothing - Pants,Junzhuang,112
+88,2025-03-31,93.0,Food - Snacks,Lafayette,195
+89,2025-05-14,474.0,Food - Dairy Alternatives,Dimovo,151
+90,2025-06-18,660.0,Food - Snacks,Yuncheng,116
+91,2024-11-29,699.0,Kitchen,Bijelo Polje,317
+92,2025-05-13,828.0,Tools,Štoky,152
+93,2025-10-09,608.0,Fitness,Chengjiao,3
+94,2025-08-14,600.0,Food - Beverages,Yantianhe,59
+95,2025-02-01,439.0,Smart Home,Selebi-Phikwe,253
+96,2025-02-08,382.0,Art Supplies,Dajanrurung,246
+97,2025-07-27,976.0,Home,Xintian,77
+98,2025-05-23,369.0,Books,Camangcamang,142
+99,2025-02-19,237.0,Food - Salads,Libao,235
+100,2025-05-09,199.0,Food - Meat,Yashiro,156
+101,2025-09-02,485.0,Kitchen,Gangba,40
+102,2025-01-20,886.0,Health,Telsiai,265
+103,2024-10-26,45.0,Food - Frozen Desserts,Zhongshan,351
+104,2025-08-02,728.0,Food - Grains,Pontinha,71
+105,2025-08-08,338.0,Kitchen,Kubangkondang,65
+106,2025-05-14,985.0,Food - Canned Goods,Muyinga,151
+107,2025-07-03,880.0,Health,Ziyang,101
+108,2025-03-15,174.0,Electronics,Nizhniy Tagil,211
+109,2025-04-16,930.0,Kitchen,Xiangzhu,179
+110,2025-06-29,74.0,Garden,Shajing,105
+111,2025-08-04,364.0,Kitchen,Dobřív,69
+112,2025-01-08,158.0,Food - Baking Goods,Minneapolis,277
+113,2024-10-17,347.0,Food - Salads,Reni,360
+114,2025-04-21,543.0,Audio,Banjar Pangkungkarung Kangin,174
+115,2025-03-13,392.0,Outdoor,Anping,213
+116,2025-02-03,376.0,Food - Seafood,Campo Quijano,251
+117,2025-03-04,565.0,Food - Frozen Food,Velyki Sorochyntsi,222
+118,2024-12-21,754.0,Clothing - Tops,Ganjiangtou,295
+119,2025-04-12,899.0,Food - Condiments,Kimje,183
+120,2025-07-17,858.0,Clothing - Activewear,Sainte-Geneviève-des-Bois,87
+121,2025-02-13,365.0,Food - Frozen Foods,Boucinha,241
+122,2025-05-27,409.0,Food - Baking,Trondheim,138
+123,2025-09-02,510.0,Health,Praia do Ribatejo,40
+124,2025-04-13,919.0,Clothing - Tops,Pancanagara,182
+125,2024-11-12,403.0,Home,Sar Chakān,334
+126,2025-01-14,396.0,Outdoor,Sainte-Martine,271
+127,2025-07-13,924.0,Travel,Quisao,91
+128,2025-10-12,406.0,Fitness,Bang Len,0
+129,2025-01-04,446.0,Accessories,Jinquan,281
+130,2024-12-09,795.0,Food - Cooking Kits,Semamung,307
+131,2025-08-26,81.0,Food - Dairy,Chełmża,47
+132,2024-12-29,1000.0,Fitness,Priboj,287
+133,2025-08-05,735.0,Food - Breakfast,Gao’an,68
+134,2025-04-13,357.0,Home,Al Mazra‘ah,182
+135,2025-07-11,31.0,Food - Frozen Foods,Xinglongquan,93
+136,2025-05-24,190.0,Food - Dairy Alternatives,Lafiagi,141
+137,2025-07-21,568.0,Food - Frozen Foods,Frolovo,83
+138,2025-10-13,956.0,Food - Dairy Alternatives,Erechim,-1
+139,2025-09-19,673.0,Home,Paris 18,23
+140,2025-02-03,13.0,Office,Huogezhuang,251
+141,2025-09-20,652.0,Food - Baking,Putrajaya,22
+142,2025-04-07,525.0,Garden,Rukem,188
+143,2025-03-21,661.0,Sports,Burujul,205
+144,2024-12-24,391.0,Kitchen,Alikalia,292
+145,2025-08-30,485.0,Toys,Niuzhuang,43
+146,2024-10-31,11.0,Accessories,Adelaide Mail Centre,346
+147,2025-02-07,158.0,Beauty,Liangkou,247
+148,2025-02-09,66.0,Food - Frozen Foods,Lanlacuni Bajo,245
+149,2025-08-09,529.0,Food - Prepared Meals,Cabouco,64
+150,2025-07-03,4.0,Travel,Mauloo,101
+151,2025-02-27,701.0,Food - Salads,Tolomango,227
+152,2025-02-17,676.0,Clothing - Accessories,Vybor,237
+153,2025-10-16,322.0,Food - Produce,Bergvliet,-4
+154,2025-09-18,454.0,Clothing - Sweaters,Lenghu,24
+155,2025-03-02,166.0,Home,Sparks,224
+156,2025-09-20,122.0,Food - Dips,Zeqin,22
+157,2024-11-14,460.0,Food - Dips,Habo,332
+158,2024-11-26,316.0,Food - Sauces,Flor da Rosa,320
+159,2024-10-22,827.0,Food - Snacks,Shuangmiaojie,355
+160,2025-09-11,852.0,Outdoor,Gaogu,31
+161,2025-05-26,436.0,Fitness,Resende,139
+162,2025-04-20,117.0,Garden,Garden Grove,175
+163,2024-12-27,180.0,Pets,Tiyuguan,289
+164,2025-04-04,751.0,Clothing - Bottoms,Saint-Bruno-de-Montarville,191
+165,2024-11-06,931.0,Pets,Pasauran,340
+166,2025-09-07,722.0,Fitness,Plymouth,35
+167,2024-12-08,907.0,Food - Frozen Foods,Matatiele,308
+168,2025-08-07,989.0,Accessories,Lakota,66
+169,2025-07-24,354.0,Audio,Hachiōji,80
+170,2024-12-23,901.0,Home,Yanjiang,293
+171,2025-08-30,348.0,Home,Naga,43
+172,2025-02-02,166.0,Food - Grains,Troitsk,252
+173,2025-06-26,701.0,Clothing - Pants,Paris 17,108
+174,2024-12-15,347.0,Food - Spices,Xichang,301
+175,2025-06-30,167.0,Food - Snacks,L'Union,104
+176,2025-02-02,714.0,Kitchen,Pau,252
+177,2025-04-17,126.0,Pets,Santo Aleixo,178
+178,2025-05-08,105.0,Food - Prepared Meals,Tullamore,157
+179,2025-07-03,272.0,Food - Frozen Foods,Eyvān,101
+180,2025-06-20,523.0,Toys,Tuhe,114
+181,2025-06-03,959.0,Gaming,Michałowo,131
+182,2025-02-25,662.0,Food - Breakfast,Rudnichnyy,229
+183,2025-03-12,230.0,Food - Sauces,Krajan Rowokangkung,214
+184,2025-08-10,109.0,Home,Zharkent,63
+185,2025-03-11,468.0,Office,Beichan,215
+186,2025-06-01,685.0,Health,Nagrog,133
+187,2025-08-18,545.0,Health,Dapaong,55
+188,2024-11-19,961.0,Food - Condiments,Da’an,327
+189,2025-06-25,577.0,Automotive,Rakvere,109
+190,2025-05-30,687.0,Food - Canned Goods,Rzhavki,135
+191,2025-07-29,98.0,Food - Snacks,Zaqatala,75
+192,2024-11-23,243.0,Food - Prepared Foods,Hongyang,323
+193,2025-02-06,473.0,Beauty,Kapsabet,248
+194,2025-01-05,630.0,Food - Condiments,Tallahassee,280
+195,2024-12-03,665.0,Fitness,Moroni,313
+196,2024-10-19,919.0,Food - Snacks,Selorejo,358
+197,2025-03-17,225.0,Food - Canned Goods,Jianping,209
+198,2025-03-25,218.0,Office,Mingfeng,201
+199,2025-09-12,287.0,Garden,Ibarra,30
+200,2025-09-11,347.0,Electronics,Yerazgavors,31
+201,2024-10-23,819.0,Food - Prepared Foods,Falun,354
+202,2025-08-29,71.0,Crafts,Whitegate,44
+203,2025-05-02,432.0,Kitchen,Dembī Dolo,163
+204,2025-05-18,155.0,Food - Snacks,Bao’an,147
+205,2024-12-22,396.0,Electronics,Heling,294
+206,2025-01-14,181.0,Food - Freezer,Proboštov,271
+207,2025-09-14,952.0,Food - Spices,Zabrze,28
+208,2025-09-06,701.0,Food - Meat,Krajan,36
+209,2025-09-09,738.0,Food - Condiments,Pirogovo,33
+210,2025-07-07,205.0,Pets,Ōdate,97
+211,2024-11-23,42.0,Fitness,Qiaochong,323
+212,2025-02-13,174.0,Accessories,Spytkowice,241
+213,2025-08-30,632.0,Electronics,Xinqiao,43
+214,2025-08-13,743.0,Automotive,Dongfeng,60
+215,2025-10-11,369.0,Safety,Flushing,1
+216,2025-04-19,761.0,Health,Wodzisław Śląski,176
+217,2024-12-18,775.0,Clothing - Accessories,Stroitel’,298
+218,2024-12-11,316.0,Bicycles,Saddina,305
+219,2025-09-14,568.0,Kitchen,Semiletka,28
+220,2025-06-05,805.0,Outdoor,Reguengos de Monsaraz,129
+221,2025-01-07,477.0,Kitchen,Calvário,278
+222,2025-04-17,524.0,Food - Frozen Foods,Savonranta,178
+223,2025-04-05,184.0,Food - Meat,Sololá,190
+224,2025-01-23,637.0,Food - Meats,Shalizhai,262
+225,2024-12-15,865.0,Office,Amos,301
+226,2025-09-09,339.0,Food - Cooking Oils,Järfälla,33
+227,2025-07-26,255.0,Food - Dairy,Lhakangtang,78
+228,2025-07-19,482.0,Toys,Nambak Tengah,85
+229,2025-01-11,792.0,Travel,Jaworze,274
+230,2024-11-06,412.0,Food - Baking,Ampelákia,340
+231,2025-06-28,166.0,Beauty,Unaí,106
+232,2024-12-24,611.0,Food - Meat,Panyingkiran,292
+233,2025-08-18,857.0,Food - Snacks,Oke Mesi,55
+234,2025-04-22,78.0,Home,Gračec,173
+235,2025-10-16,421.0,Clothing - Shirts,Dawei,-4
+236,2025-10-11,827.0,Wearable Tech,Balud,1
+237,2025-10-16,741.0,Clothing - Dresses,Asan,-4
+238,2025-10-03,571.0,Food - Condiments,Savalou,9
+239,2025-07-25,30.0,Art Supplies,Toledo,79
+240,2025-09-23,703.0,Kitchen,Les Cèdres,19
+241,2025-01-28,763.0,Accessories,Jiangpu,257
+242,2025-09-24,347.0,Fitness,Leme,18
+243,2025-07-14,355.0,Food - Frozen Foods,Yajiang,90
+244,2025-08-30,50.0,Accessories,Tikhoretsk,43
+245,2025-02-01,487.0,Kitchen,Gerelayang,253
+246,2024-12-29,697.0,Outdoor,Siedleczka,287
+247,2025-04-24,575.0,Gaming,Si’en,171
+248,2025-04-30,349.0,Food - Snacks,Dana,165
+249,2024-10-19,466.0,Food - Dairy Alternatives,Sihanoukville,358
+250,2025-04-14,521.0,Food - Produce,Whitegate,181
+251,2025-09-22,364.0,Home,Sutton,20
+252,2025-08-14,201.0,Automotive,Kangin,59
+253,2024-12-18,662.0,Audio,Vallauris,298
+254,2025-05-09,529.0,Food - Condiments,Wengaingo,156
+255,2025-06-14,893.0,Safety,Kebon,120
+256,2025-06-01,244.0,Food - Snacks,Airmata,133
+257,2024-11-03,529.0,Clothing - Footwear,Soldato-Aleksandrovskoye,343
+258,2025-07-04,916.0,Toys,Alingsås,100
+259,2025-08-03,948.0,Food - Snacks,Sekampung,70
+260,2025-10-01,902.0,Food - Frozen,Shtip,11
+261,2025-09-20,731.0,Food - Salads,Anping,22
+262,2025-08-24,947.0,Food - Frozen Meals,Rafaï,49
+263,2025-04-05,507.0,Food - Beverages,Kumagaya,190
+264,2024-10-17,20.0,Home,Scholkine,360
+265,2025-05-21,644.0,Outdoor,Corral,144
+266,2024-11-23,648.0,Fitness,Matsuyama,323
+267,2025-03-12,707.0,Kitchen,Sam Ngam,214
+268,2024-11-25,584.0,Food - Household,Honiara,321
+269,2025-09-28,811.0,Outdoor,Kuhmoinen,14
+270,2025-08-15,938.0,Food - Frozen,Porirua,58
+271,2025-09-11,954.0,Health,Kampungsusah,31
+272,2025-08-17,470.0,Pets,Mariefred,56
+273,2025-01-22,476.0,Footwear,Пласница,263
+274,2025-02-28,528.0,Furniture,Rawannawi Village,226
+275,2024-11-19,222.0,Fitness,Xiagang,327
+276,2025-05-10,968.0,Food - Meat,Agadez,155
+277,2025-06-02,153.0,Food - Beverages,Megalochórion,132
+278,2025-04-24,268.0,Food - Baking,Feliciano,171
+279,2025-08-14,537.0,Home,Macas,59
+280,2025-09-14,749.0,Garden,Yunlu,28
+281,2025-10-01,811.0,Kitchen,Urengoy,11
+282,2025-03-23,576.0,Food,Yinjiang,203
+283,2025-04-08,593.0,Clothing - Bottoms,Jatiklampok,187
+284,2025-01-03,207.0,Photography,Wadungasri,282
+285,2025-10-01,69.0,Food - Snacks,Criação Velha,11
+286,2025-03-22,625.0,Pets,Tshaneni,204
+287,2025-08-01,781.0,Accessories,Nganane,72
+288,2025-04-07,98.0,Smart Home,Puan,188
+289,2025-04-05,850.0,Outdoor,Tpig,190
+290,2025-08-09,395.0,Food - Condiments,Bakıxanov,64
+291,2025-05-26,223.0,Food - Frozen Foods,Pabuaran,139
+292,2025-02-02,609.0,Food - Canned Goods,Groblersdal,252
+293,2024-10-18,906.0,Food - Frozen Food,Leiwang,359
+294,2025-02-05,999.0,Toys,Sidaraja,249
+295,2025-01-31,185.0,Food - Dairy,Boniewo,254
+296,2024-11-13,290.0,Food - Dairy,Pingli,333
+297,2025-08-18,608.0,Clothing - Coats,Cotahuasi,55
+298,2024-12-31,196.0,Outdoor,Heby,285
+299,2025-01-03,175.0,Home,Kowingir,282
+300,2024-11-06,356.0,Fitness,Gaxung,340
+301,2025-02-23,65.0,Audio,El Zapote,231
+302,2024-12-29,907.0,Food - Bakery,Bradford,287
+303,2025-10-03,523.0,Garden,Lyantonde,9
+304,2025-06-30,292.0,Food - Condiments,Matiompong,104
+305,2025-03-17,707.0,Accessories,Gazanjyk,209
+306,2025-04-24,571.0,Food - Prepared Foods,Payao,171
+307,2025-03-14,986.0,Food - Snacks,Frederiksberg,212
+308,2025-02-27,48.0,Outdoor,Dayanggezhuang,227
+309,2024-12-26,633.0,Food - Grains,Köneürgench,290
+310,2025-03-08,463.0,Kitchen,Balahovit,218
+311,2024-12-13,336.0,Food - Breakfast,Toupopu,303
+312,2024-10-20,862.0,Food - Nuts,Bacacay,357
+313,2025-05-21,611.0,Kitchen,Sanxi,144
+314,2025-03-12,178.0,Accessories,San Clemente,214
+315,2025-01-15,589.0,Home Appliances,Shazi,270
+316,2025-01-31,185.0,Food - Condiments,Washington,254
+317,2024-12-28,179.0,Home Appliances,Garango,288
+318,2024-10-27,918.0,Food - Vegetables,Dýšina,350
+319,2024-10-23,853.0,Food - Pantry,Ochojno,354
+320,2025-10-07,244.0,Office,Rantepang,5
+321,2025-03-15,223.0,Garden,Waeng Yai,211
+322,2025-06-09,176.0,Food - Bakery,Rybache,125
+323,2024-10-20,551.0,Tools,Moville,357
+324,2025-10-03,692.0,Office,Toulouse,9
+325,2025-06-24,390.0,Kitchen,Yanling,110
+326,2025-07-31,899.0,Travel,Kediren,73
+327,2025-01-23,673.0,Food - Snacks,Blang Dalam,262
+328,2025-04-21,318.0,Books,Acli,174
+329,2024-12-03,792.0,Home Appliances,Al Badārī,313
+330,2025-10-07,942.0,Outdoor,Yanqian,5
+331,2025-02-13,949.0,Food - Canned Goods,Bulakbanjar,241
+332,2025-06-15,355.0,Garden,Narita,119
+333,2025-08-22,688.0,Kitchen,Saint-Constant,51
+334,2025-08-10,841.0,Toys,Floresta,63
+335,2025-05-02,496.0,Food - Fresh Produce,Comandante Luis Piedra Buena,163
+336,2025-08-17,921.0,Outdoor,Kisasa,56
+337,2025-08-23,626.0,Health,Kumba,50
+338,2025-05-17,970.0,Crafts,Kepahiang,148
+339,2025-07-15,941.0,Electronics,Laguna Limpia,89
+340,2025-06-08,630.0,Kitchen,Durham,126
+341,2024-11-20,374.0,Outdoor,Sallanches,326
+342,2025-09-05,800.0,Food - Produce,Miðvágur,37
+343,2025-03-03,504.0,Food - Beverages,Pimbalayan,223
+344,2024-12-13,892.0,Food - Breakfast,Dengjia,303
+345,2025-10-15,223.0,Food - Canned Goods,Kunwi,-3
+346,2025-10-15,984.0,Health,Zamoskvorech’ye,-3
+347,2025-03-16,576.0,Food - Snacks,Sigeng,210
+348,2024-12-20,404.0,Food - Sauces,Casal da Serra,296
+349,2025-10-07,637.0,Food - Fruits,Itabirito,5
+350,2025-10-05,417.0,Electronics,Salanegara,7
+351,2024-11-30,566.0,Pets,Bumba,316
+352,2025-04-08,87.0,Sports,Sailaitang,187
+353,2024-11-01,795.0,Pets,Dankama,345
+354,2025-10-16,322.0,Kitchen,Dadong,-4
+355,2025-06-16,186.0,Home,Pakemitan,118
+356,2025-01-06,976.0,Outdoor,Dzoraghbyur,279
+357,2025-09-17,913.0,Home,Pospelikha,25
+358,2025-08-27,864.0,Outdoor,Norrköping,46
+359,2024-11-25,496.0,Food - Prepared Foods,Megalochórion,321
+360,2025-06-11,668.0,Food - Frozen Meals,Krajan Battal,123
+361,2024-11-11,607.0,Food - Condiments,Ciomas,335
+362,2025-07-24,965.0,Clothing - Accessories,Cockburn Town,80
+363,2025-04-02,698.0,Travel,Metapán,193
+364,2024-10-19,316.0,Food - Snacks,Quimper,358
+365,2025-05-08,375.0,Kitchen,Sirte,157
+366,2025-04-25,505.0,Smart Home,Xujia,170
+367,2025-04-17,86.0,Food - Snacks,San Jose,178
+368,2025-09-27,925.0,Pets,Oni,15
+369,2025-09-26,303.0,Home,Blantyre,16
+370,2025-06-16,586.0,Food - Baking,Barbosa,118
+371,2025-06-15,624.0,Food - Canned Goods,Tlogowetan,119
+372,2025-07-13,441.0,Food - Bakery,Yantianhe,91
+373,2025-07-22,658.0,Kitchen,Ixopo,82
+374,2025-07-06,269.0,Food - Frozen Desserts,Rizal,98
+375,2025-07-04,306.0,Garden,Trenton,100
+376,2024-10-31,451.0,Health,Lélouma,346
+377,2024-11-01,81.0,Toys,Kabin Buri,345
+378,2025-01-08,790.0,Food - Frozen Foods,Shache,277
+379,2025-06-18,972.0,Clothing - Outerwear,Motema,116
+380,2024-12-23,473.0,Kitchen,Oepula,293
+381,2025-05-11,166.0,Kitchen,Bancak Wetan,154
+382,2024-10-31,565.0,Home,Moita,346
+383,2025-10-03,111.0,Food - Frozen Vegetables,Wola Filipowska,9
+384,2025-07-29,364.0,Outdoor,Shelabolikha,75
+385,2025-08-13,416.0,Kitchen,Rokytne,60
+386,2025-05-17,343.0,Food - Beverages,Huskvarna,148
+387,2025-05-24,876.0,Health,Yunmen,141
+388,2025-06-26,589.0,Food - Snacks,Kamenka,108
+389,2025-06-17,330.0,Clothing - Dresses,Yunzhong,117
+390,2025-03-30,662.0,Outdoor,Prochowice,196
+391,2025-04-13,164.0,Kitchen,Łubnice,182
+392,2025-04-10,641.0,Photography,Xinpu,185
+393,2025-06-23,965.0,Food - Condiments,Borek Wielkopolski,111
+394,2025-04-20,852.0,Food - Canned Goods,Cachí,175
+395,2025-03-11,132.0,Sports,Vatutine,215
+396,2025-05-19,386.0,Home,Luyang,146
+397,2024-12-29,964.0,Outdoor,Verkhniy Rohachyk,287
+398,2025-09-26,275.0,Food - Meat,Listvyanskiy,16
+399,2025-07-06,268.0,Food - Meat,Utajärvi,98
+400,2025-01-13,392.0,Outdoor,Baozi,272
+401,2024-11-08,317.0,Home,Pelotas,338
+402,2025-03-09,346.0,Clothing - Accessories,Hexi,217
+403,2025-03-27,674.0,Clothing - Pants,Chatturat,199
+404,2025-07-24,679.0,Kitchen,Qümong,80
+405,2025-01-24,225.0,Food - Frozen Foods,Biyang,261
+406,2025-10-10,504.0,Food - Condiments,Tuapse,2
+407,2025-10-11,174.0,Smart Home,Hitachi-Naka,1
+408,2025-03-08,665.0,Food - Frozen Vegetables,Kampungruweh,218
+409,2025-06-04,773.0,Safety,Thị Trấn Quế,130
+410,2025-03-22,63.0,Gaming,Mayhan,204
+411,2025-10-06,809.0,Food - Grains,Guantian,6
+412,2025-10-11,440.0,Kitchen,Achiras,1
+413,2025-04-19,588.0,Health,Tomobe,176
+414,2025-08-07,555.0,Food - Dairy,Lendava,66
+415,2024-10-17,780.0,Food - Frozen Foods,Stronie,360
+416,2025-02-14,720.0,Home,Jawand,240
+417,2024-12-15,628.0,Kitchen,Mitrópoli,301
+418,2025-09-03,294.0,Food - Sauces,Lixu,39
+419,2025-03-10,23.0,Food - Sauces,Cobre,216
+420,2025-08-04,1000.0,Food - Breakfast,Lanos,69
+421,2025-09-18,532.0,Food - Meat,Isheyevka,24
+422,2025-09-24,874.0,Footwear,Lichengdao,18
+423,2025-02-23,56.0,Home,Carmen,231
+424,2025-04-08,511.0,Food - Frozen Foods,Vrbice,187
+425,2024-11-19,749.0,Kitchen,Sadowie,327
+426,2024-11-23,155.0,Food - Breakfast,Ambatondrazaka,323
+427,2024-12-25,119.0,Home,Batad,291
+428,2024-11-16,630.0,Food - Breakfast,Yijiang,330
+429,2025-09-05,714.0,Food - Baking,Sandviken,37
+430,2024-10-25,197.0,Books,Gegernoong,352
+431,2025-06-17,340.0,Food - Canned Goods,Outeirô,117
+432,2025-08-03,297.0,Food - Grocery,Североморск-3,70
+433,2025-05-18,955.0,Home,Pyhäsalmi,147
+434,2025-07-04,458.0,Beauty,Timurjaya,100
+435,2025-02-26,367.0,Food - Prepared Meals,Tournavista,228
+436,2025-03-03,853.0,Food - Produce,Konstantinovo,223
+437,2025-08-26,116.0,Food - Snacks,Chico,47
+438,2025-01-03,392.0,Audio,Tengjia,282
+439,2024-12-12,866.0,Food - Canned Goods,Nässjö,304
+440,2025-01-26,323.0,Home,Yishui,259
+441,2025-06-18,857.0,Electronics,Butubut Norte,116
+442,2025-10-10,601.0,Food - Seasonings,Wuying,2
+443,2025-03-25,217.0,Clothing - Activewear,Borok,201
+444,2024-12-27,826.0,Food - Meat Alternatives,Trondheim,289
+445,2025-01-31,776.0,Food - Snacks,Tapilon,254
+446,2025-07-05,731.0,Food - Breakfast,Palma Gil,99
+447,2025-08-20,22.0,Home,Jingguan,53
+448,2025-08-20,320.0,Food - Produce,Long Xuyên,53
+449,2025-07-20,596.0,Kitchen,Potulando,84
+450,2025-02-14,250.0,Food - Prepared Meals,Brumado,240
+451,2025-04-05,190.0,Food - Frozen Vegetables,La Breita,190
+452,2025-07-21,759.0,Food - Snacks,Vohipaho,83
+453,2025-09-18,705.0,Outdoor,Grosuplje,24
+454,2024-12-12,111.0,Fitness,Trondheim,304
+455,2025-05-10,82.0,Fitness,Monte Mor,155
+456,2025-10-04,375.0,Fitness,Dinititi,8
+457,2025-06-06,9.0,Food - Baking Goods,Araguari,128
+458,2025-09-09,371.0,Home,Yangzi,33
+459,2025-05-26,501.0,Food - Frozen Foods,Povarovo,139
+460,2024-10-20,667.0,Fitness,Lianhua,357
+461,2025-10-08,264.0,Home,Boston,4
+462,2025-07-21,186.0,Pets,Gandiaye,83
+463,2024-12-12,771.0,Home,Kladruby,304
+464,2025-05-03,324.0,Outdoor,Xiaomenjia,162
+465,2025-01-26,532.0,Garden,Cortes,259
+466,2025-05-09,649.0,Office,Waddān,156
+467,2024-11-23,222.0,Food - Snacks,Sumberagung,323
+468,2024-11-10,376.0,Food - Snacks,Lyubeshiv,336
+469,2025-05-25,497.0,Toys,Chhātak,140
+470,2025-04-10,333.0,Food - Snacks,Chatuchak,185
+471,2025-03-19,713.0,Food - Canned Goods,Wonorejo,207
+472,2025-02-18,881.0,Home,Otyniya,236
+473,2024-12-18,528.0,Food - Sauces,Pilar,298
+474,2025-02-27,961.0,Food - Condiments,Sumberjeruk,227
+475,2025-02-07,966.0,Smart Home,Cajamar,247
+476,2025-09-23,36.0,Food - Snacks,Chekhov,19
+477,2025-01-02,965.0,Food - Desserts,Falāvarjān,283
+478,2025-06-16,497.0,Toys,Tygda,118
+479,2025-03-17,920.0,Food - Grains,Jindong,209
+480,2025-08-04,274.0,Food - Grains,Cotovia,69
+481,2025-06-12,657.0,Food,Kawakawa,122
+482,2024-12-13,710.0,Home,Olutanga,303
+483,2025-04-08,251.0,Food - Frozen,Candelaria,187
+484,2025-09-04,464.0,Office,Sidonganti,38
+485,2024-11-30,394.0,Pets,Bích Động,316
+486,2025-07-08,445.0,Clothing - Shirts,Ciudad Bolívar,96
+487,2025-06-27,407.0,Home,Tozkhurmato,107
+488,2025-03-22,376.0,Food - Condiments,Rawson,204
+489,2025-04-29,222.0,Food - Frozen Foods,Demir Hisar,166
+490,2025-08-15,504.0,Audio,Dashi,58
+491,2025-08-19,205.0,Fitness,Amuru,54
+492,2025-05-18,295.0,Garden,Tolbazy,147
+493,2025-08-08,0.0,Fitness,Martil,65
+494,2025-07-22,355.0,Fitness,Kampunganyar,82
+495,2024-12-05,13.0,Food - Fruits,Zhangjiafang,311
+496,2025-07-15,883.0,Food - Snacks,Mbanza-Ngungu,89
+497,2024-12-21,285.0,Food - Snacks,Västra Frölunda,295
+498,2024-10-20,220.0,Food - Condiments,Glinojeck,357
+499,2025-04-29,686.0,Food - Vegetarian,Nuwara Eliya,166
+500,2025-03-14,859.0,Food - Meat,Tokuyama,212
+501,2025-07-22,565.0,Food - Prepared Foods,Opařany,82
+502,2025-05-05,836.0,Food - Meat,Orekhovo-Borisovo,160
+503,2024-12-02,71.0,Food - Deli Meats,Miskolc,314
+504,2025-08-28,722.0,Toys,Socorro,45
+505,2024-12-04,198.0,Food - Snacks,Tielong,312
+506,2025-03-28,431.0,Food - Bakery,Joševa,198
+507,2025-10-15,623.0,Kitchen,Ailibugai,-3
+508,2025-04-13,454.0,Food - Snacks,Tunduma,182
+509,2025-03-27,234.0,Home,Rios Frios,199
+510,2025-01-20,10.0,Audio,Novovoronezh,265
+511,2025-03-31,24.0,Food - Frozen Meals,Las Palmas,195
+512,2025-02-21,845.0,Kitchen,Subusub,233
+513,2025-08-20,426.0,Toys,Santiago dos Velhos,53
+514,2025-06-05,697.0,Food - Prepared Foods,Marseille,129
+515,2025-03-15,685.0,Food - Meal Kits,Depok,211
+516,2025-04-22,949.0,Accessories,Tegalgede,173
+517,2025-05-23,8.0,Food - Canned Goods,Kuala Lumpur,142
+518,2025-03-17,834.0,Food - Bakery,Parang,209
+519,2024-12-03,210.0,Kitchen,Sidi Redouane,313
+520,2025-02-02,119.0,Food - Produce,Kouvola,252
+521,2025-01-22,227.0,Food - Produce,Viškovci,263
+522,2025-04-23,820.0,Office,Mensalong,172
+523,2025-06-07,154.0,Food - Grains,Liuduzhai,127
+524,2024-10-24,227.0,Clothing - Footwear,Placer,353
+525,2024-11-16,422.0,Food - Snacks,Cisiec,330
+526,2024-11-16,392.0,Garden,Enhtal,330
+527,2025-02-09,253.0,Food - Meat,Shiliting,245
+528,2024-11-01,391.0,Toys,Maroua,345
+529,2024-11-27,338.0,Food - Freezer,Pringgabaya,319
+530,2025-03-29,756.0,Food - Produce,Qaram Qōl,197
+531,2024-10-19,888.0,Food - Condiments,Złocieniec,358
+532,2025-05-15,625.0,Food - Snacks,São Francisco do Conde,150
+533,2024-12-15,450.0,Office,Ayia Napa,301
+534,2025-08-23,916.0,Fitness,Camden,50
+535,2025-05-10,319.0,Office,Houndé,155
+536,2025-01-24,60.0,Office,Tsákoi,261
+537,2025-06-19,258.0,Kitchen,Gus’-Khrustal’nyy,115
+538,2025-06-24,167.0,Kitchen,Voinjama,110
+539,2025-06-17,160.0,Kitchen,Reforma,117
+540,2025-03-31,353.0,Food - Condiments,Zlatar,195
+541,2025-06-07,995.0,Automotive,Barisāl,127
+542,2024-12-04,764.0,Food - Snacks,Songying,312
+543,2025-05-06,154.0,Pets,Xiaomian,159
+544,2024-12-14,303.0,Pets,Klau,302
+545,2024-11-01,371.0,Food - Sauces,Częstochowa,345
+546,2024-11-03,344.0,Home,Panjir,343
+547,2025-06-17,153.0,Home,Voronkov,117
+548,2025-10-04,118.0,Clothing - Outerwear,Turka,8
+549,2025-08-21,699.0,Food - Frozen Meals,Kiili,52
+550,2025-04-13,222.0,Food - Produce,Mang’it Shahri,182
+551,2024-10-29,664.0,Pets,Hino,348
+552,2024-10-23,251.0,Music,Tessalit,354
+553,2024-12-28,369.0,Kitchen,Santa Cruz,288
+554,2025-07-25,681.0,Food - Frozen Foods,Las Yaras,79
+555,2025-09-04,186.0,Food - Beverages,Bacalan,38
+556,2025-07-11,748.0,Food - Snacks,Los Charrúas,93
+557,2025-01-22,699.0,Automotive,Verkhn’odniprovs’k,263
+558,2024-11-14,319.0,Fitness,Prachin Buri,332
+559,2025-06-12,271.0,Accessories,Luchegorsk,122
+560,2024-11-29,424.0,Food - Prepared Meals,Hezuo,317
+561,2025-05-16,730.0,Fitness,Phuthaditjhaba,149
+562,2025-06-23,282.0,Fitness,Goubangzi,111
+563,2025-04-29,323.0,Food - Frozen Foods,Akhtarīn,166
+564,2025-05-17,863.0,Food - Seafood,Ihuari,148
+565,2025-06-11,189.0,Food - Dressings,Singa,123
+566,2025-04-18,843.0,Food - Breakfast,Nishiwaki,177
+567,2025-03-17,789.0,Fitness,Fantan,209
+568,2025-01-23,284.0,Food - Condiments,Hagonoy,262
+569,2025-01-16,465.0,Food - Condiments,Vratsa,269
+570,2025-04-30,657.0,Food - Snacks,Demerval Lobão,165
+571,2024-12-01,445.0,Tools,Padre Paraíso,315
+572,2025-03-21,775.0,Food - Prepared Foods,Tongyuanpu,205
+573,2024-12-30,258.0,Kitchen,Wakimachi,286
+574,2024-11-18,506.0,Food - Spices,Herīs,328
+575,2025-08-09,593.0,Health,Al Wāsiţah,64
+576,2025-09-21,910.0,Kitchen,Itapicuru,21
+577,2024-11-04,137.0,Electronics,Gyumri,342
+578,2025-05-08,943.0,Food - Beverages,Qinling Jieban,157
+579,2025-07-05,314.0,Clothing,Bangui,99
+580,2025-09-04,33.0,Fitness,Nice,38
+581,2025-07-02,240.0,Food - Frozen Foods,Kulia Village,102
+582,2025-01-20,139.0,Food - Beverages,Blumenau,265
+583,2025-05-24,961.0,Kitchen,Phra Pradaeng,141
+584,2025-06-16,534.0,Garden,Vodnyy,118
+585,2024-11-03,173.0,Toys,Yenangyaung,343
+586,2025-07-12,548.0,Home,Carcassonne,92
+587,2025-02-10,741.0,Food - Breakfast,Cabannungan Second,244
+588,2024-12-12,978.0,Food - Condiments,Várzea Grande,304
+589,2025-02-20,850.0,Food - Salad Toppings,Borzechów,234
+590,2025-03-12,625.0,Health,Musan-ŭp,214
+591,2025-02-11,203.0,Food - Snacks,Panghadangan,243
+592,2025-02-07,291.0,Automotive,Żoliborz,247
+593,2025-02-13,760.0,Clothing - Activewear,Ramat Gan,241
+594,2025-03-28,355.0,Food - Frozen Foods,Boyeros,198
+595,2024-11-23,313.0,Kitchen,Kuching,323
+596,2025-09-09,114.0,Food - Snacks,Konibodom,33
+597,2025-04-12,144.0,Food - Canned Goods,Hebu,183
+598,2025-04-13,38.0,Electronics,Trail,182
+599,2024-10-20,899.0,Food,Caen,357
+600,2025-02-23,853.0,Pets,Quilmes,231
+601,2025-10-14,64.0,Kitchen,Pandi,-2
+602,2025-10-04,70.0,Outdoor,Petit Valley,8
+603,2024-11-14,944.0,Clothing - Outerwear,Imrīsh,332
+604,2024-11-29,284.0,Clothing - Bottoms,Kaizuka,317
+605,2025-04-05,178.0,Food - Cereals,Kwolla,190
+606,2025-01-24,159.0,Garden,Litian,261
+607,2024-11-24,979.0,Food - Condiments,Hīt,322
+608,2024-11-27,857.0,Outdoor,Muesanaik,319
+609,2025-07-19,241.0,Photography,Ma‘lūlā,85
+610,2025-09-11,238.0,Fitness,Duncans,31
+611,2025-04-06,821.0,Food - Frozen Foods,Villa Santa Rita,189
+612,2025-01-29,531.0,Food - Snacks,Boljoon,256
+613,2024-11-19,886.0,Home,Gilowice,327
+614,2024-10-30,812.0,Food - Snacks,Zakamensk,347
+615,2025-08-22,276.0,Crafts,Gracias,51
+616,2025-05-25,707.0,Food - Seafood,Horana South,140
+617,2025-10-13,952.0,Bathroom,Panyarang,-1
+618,2025-08-06,552.0,Food - Baking Goods,Rostov-na-Donu,67
+619,2025-06-18,330.0,Home,Liuhe,116
+620,2024-11-29,345.0,Bicycles,Trollhättan,317
+621,2025-04-05,704.0,Food - Condiments,Suphan Buri,190
+622,2025-10-04,468.0,Food - Grains,Shanhou,8
+623,2025-07-02,920.0,Food - Produce,Bombarral,102
+624,2025-04-28,495.0,Food - Vegetables,Shijing,167
+625,2025-01-07,71.0,Food - Nuts,Igbaras,278
+626,2025-07-20,50.0,Home,Mukacheve,84
+627,2025-09-23,939.0,Kitchen,Baculongan,19
+628,2025-02-24,618.0,Food - Breakfast,Napanee Downtown,230
+629,2025-10-16,168.0,Home,Shāhīn Shahr,-4
+630,2024-12-31,148.0,Garden,Łukowa,285
+631,2025-05-27,193.0,Garden,Padurung,138
+632,2024-11-23,754.0,Food - Dairy,Puyan,323
+633,2024-10-29,566.0,Beauty,Mafang,348
+634,2025-07-24,785.0,Kitchen,Chalandrítsa,80
+635,2025-01-19,623.0,Food - Bakery,Põltsamaa,266
+636,2025-04-14,663.0,Storage,Betulia,181
+637,2025-02-15,61.0,Food - Meat,Grammatikó,239
+638,2025-06-22,15.0,Food - Cooking Kits,Puerto Rico,112
+639,2025-10-01,866.0,Food - Prepared Meals,Ngrejo,11
+640,2024-11-17,429.0,Clothing - Bottoms,Nueva Loja,329
+641,2025-01-01,858.0,Health,Yartsevo,284
+642,2025-03-18,75.0,Outdoor,Taytay,208
+643,2024-12-27,548.0,Food - Bakery,Lisieux,289
+644,2024-11-27,236.0,Clothing,Chengyang,319
+645,2025-04-30,654.0,Food - Spices,Ciénega,165
+646,2025-08-20,917.0,Clothing - Shirts,Murygino,53
+647,2025-08-03,166.0,Food - Condiments,Liren,70
+648,2025-02-07,927.0,Food - Baking,Strawberry Hills,247
+649,2025-03-06,271.0,Outdoor,Mabugang,220
+650,2025-04-22,245.0,Fitness,Gondanglegi Wetan,173
+651,2024-10-20,467.0,Clothing,Gobernador Ingeniero Valentín Virasoro,357
+652,2025-10-11,658.0,Food - Produce,Kastornoye,1
+653,2025-09-05,196.0,Outdoor,Kut Chap,37
+654,2025-03-10,740.0,Toys,Congas,216
+655,2025-08-01,658.0,Outdoor,Punta Hermosa,72
+656,2025-09-12,224.0,Accessories,Rungis,30
+657,2025-04-24,314.0,Food - Nut Butters,Lipahan,171
+658,2025-02-13,851.0,Clothing - Footwear,Sypniewo,241
+659,2024-12-14,443.0,Food - Dips,Taiping,302
+660,2024-12-06,611.0,Fitness,Azogues,310
+661,2025-05-17,68.0,Kitchen,Jiangzhou,148
+662,2025-04-07,552.0,Home,Brondong,188
+663,2025-06-29,29.0,Food - Seasonings,Coaticook,105
+664,2024-12-20,624.0,Smart Home,Ritchie,296
+665,2025-09-15,297.0,Food - Frozen Meals,Parada de Pinhão,27
+666,2025-05-18,414.0,Home,Lugait,147
+667,2025-03-21,343.0,Home,Yuwan,205
+668,2025-07-23,971.0,Food - Breakfast,Kuzhu,81
+669,2025-03-24,922.0,Food - Frozen Foods,Forquilhinha,202
+670,2024-11-24,262.0,Audio,Funan Chengguanzhen,322
+671,2025-02-22,648.0,Smart Home,Tando Jām,232
+672,2024-11-19,243.0,Food - Frozen Foods,Fort-de-France,327
+673,2025-09-25,266.0,Food - Condiments,Mandala,17
+674,2025-02-07,978.0,Food - Condiments,Pingfeng,247
+675,2024-11-23,291.0,Food - Dairy Alternatives,Mananara,323
+676,2025-10-12,882.0,Food - Sides,Xinchong,0
+677,2025-08-24,257.0,Home,Cigarogol,49
+678,2024-12-10,24.0,Garden,Mutum,306
+679,2025-08-03,92.0,Food - Canned Goods,Šoštanj,70
+680,2025-07-18,258.0,Outdoor,Yelizavetinskaya,86
+681,2025-08-19,911.0,Food - Snacks,Tunal,54
+682,2024-10-24,13.0,Gaming,San Ramon,353
+683,2025-09-20,702.0,Food - Dairy,Mutoko,22
+684,2025-08-25,859.0,Food - Vegetables,Tongren,48
+685,2025-03-19,904.0,Food - Baking,Ayteke Bi,207
+686,2024-10-27,555.0,Food - Produce,Krajan Keboromo,350
+687,2024-10-30,209.0,Outdoor,Maracaibo,347
+688,2025-03-04,271.0,Audio,Dian-ay,222
+689,2025-01-30,677.0,Food - Dairy,Garagoa,255
+690,2024-11-27,14.0,Pets,Đồi Ngô,319
+691,2025-04-14,648.0,Food - Snacks,Acarigua,181
+692,2025-06-21,327.0,Clothing - Dresses,Cacocum,113
+693,2025-03-26,482.0,Food - Freezer,Lagkadás,200
+694,2025-02-03,573.0,Health,Chadiza,251
+695,2025-01-15,90.0,Kitchen,Xudat,270
+696,2024-11-29,5.0,Computers,San Pedro Apartado,317
+697,2025-01-09,58.0,Toys,Blumenau,276
+698,2025-08-14,257.0,Accessories,Qingu,59
+699,2024-12-11,735.0,Food - Canned Goods,Quartier Militaire,305
+700,2025-06-26,861.0,Kitchen,Shuangshipu,108
+701,2025-05-31,272.0,Travel,Fuding,134
+702,2025-06-24,123.0,Food - Meat,Nankai,110
+703,2025-07-13,335.0,Kitchen,Chilecito,91
+704,2024-12-10,266.0,Food - Salads,Uppsala,306
+705,2025-06-15,509.0,Food - Meal Kits,Sydney,119
+706,2024-11-23,15.0,Health,Gresik,323
+707,2025-08-11,287.0,Food - Frozen Meals,Parelhas,62
+708,2025-09-06,109.0,Pets,Jalaud,36
+709,2025-06-24,591.0,Books,Ichinoseki,110
+710,2025-02-06,972.0,Food - Condiments,Deba Habe,248
+711,2025-08-31,790.0,Kitchen,Zaslawye,42
+712,2025-04-15,760.0,Toys,Seka,180
+713,2025-02-15,774.0,Food - Salads,Dashuipo,239
+714,2024-11-24,262.0,Clothing - Footwear,Lagoaça,322
+715,2025-05-23,712.0,Outdoor,Lengor,142
+716,2025-10-05,161.0,Food - Snacks,Uruguaiana,7
+717,2025-02-26,366.0,Home,Niedzica,228
+718,2025-09-04,434.0,Beauty,Itsukaichi,38
+719,2024-11-08,95.0,Food - Soups,Nashville,338
+720,2025-07-31,817.0,Food - Produce,Jönköping,73
+721,2025-03-07,394.0,Fitness,Luokeng,219
+722,2025-02-12,451.0,Electronics,Zhemtala,242
+723,2024-11-15,387.0,Photography,Sezures,331
+724,2024-12-28,935.0,Food - Sauces,Gareba,288
+725,2025-10-06,453.0,Food - Breakfast,Era,6
+726,2025-04-19,853.0,Food - Breakfast,Minneapolis,176
+727,2025-06-15,215.0,Food - Deli,Wurigelebur,119
+728,2025-01-08,332.0,Photography,Boavista,277
+729,2025-04-25,400.0,Toys,Goght’,170
+730,2025-03-15,765.0,Food - Meat,Bungkulan,211
+731,2024-12-11,69.0,Kitchen,Lahān,305
+732,2025-09-10,419.0,Fitness,Umuarama,32
+733,2024-12-19,795.0,Travel,Del Valle,297
+734,2025-04-06,680.0,Computers,Gračanica,189
+735,2025-10-15,424.0,Gaming,Katwijk,-3
+736,2024-12-14,305.0,Food - Jams & Jellies,Chaviña,302
+737,2025-02-01,440.0,Kitchen,Sulo,253
+738,2024-12-12,570.0,Food - Produce,San Marcos,304
+739,2025-09-24,653.0,Food - Frozen Desserts,Ciakar,18
+740,2025-07-29,81.0,Food - Grains,Midland,75
+741,2025-08-25,160.0,Food - Snacks,Maicao,48
+742,2025-03-20,172.0,Outdoor,Kołbaskowo,206
+743,2024-11-08,894.0,Food - Beverages,Huainan,338
+744,2025-01-24,971.0,Electronics,Gujō,261
+745,2024-12-03,504.0,Toys,Malangwa,313
+746,2025-01-15,826.0,Clothing - Shoes,Bonthe,270
+747,2025-08-05,873.0,Food - Household,Negeriagung,68
+748,2025-09-20,661.0,Food - Condiments,Pamupukan,22
+749,2024-11-06,579.0,Food - Snacks,Telêmaco Borba,340
+750,2025-06-11,988.0,Travel,Zhongshanmen,123
+751,2024-12-26,961.0,Audio,Serrinha,290
+752,2025-05-23,163.0,Clothing - Activewear,Sidomulyo,142
+753,2025-08-31,724.0,Books,Bobigny,42
+754,2024-12-25,943.0,Food - Produce,Yingpu,291
+755,2025-10-13,528.0,Home,Lumbatan,-1
+756,2024-11-26,324.0,Food - Breakfast,Az̧ Z̧alī‘ah,320
+757,2025-09-01,299.0,Kitchen,Monção,41
+758,2025-07-28,974.0,Kitchen,Curridabat,76
+759,2025-08-14,744.0,Food - Produce,Heyu,59
+760,2025-05-18,317.0,Food - Meat,Xaçmaz,147
+761,2024-10-22,309.0,Outdoor,Stari Lec,355
+762,2025-02-08,124.0,Pets,Tralee,246
+763,2025-05-03,154.0,Food - Beverages,Longcheng,162
+764,2025-10-06,333.0,Food - Dairy,Sijiqing,6
+765,2025-02-22,782.0,Food - Bakery,Klenak,232
+766,2025-06-06,315.0,Food - Canned Goods,Wilczyce,128
+767,2024-11-27,395.0,Food - Frozen Foods,Jetafe,319
+768,2025-04-07,805.0,Food - Bakery,Bangkok,188
+769,2024-11-24,649.0,Kitchen,Norrtälje,322
+770,2025-05-11,670.0,Food - Condiments,Janowice,154
+771,2025-08-01,691.0,Food - Baking Goods,Ciranca Satu,72
+772,2025-09-09,471.0,Smart Home,Santa Luzia,33
+773,2024-12-28,341.0,Food - Prepared Foods,Stapleford,288
+774,2025-03-09,869.0,Kitchen,pamas,217
+775,2025-07-28,721.0,Food - Dairy,Beixiaoying,76
+776,2025-04-07,59.0,Pets,Grojec,188
+777,2024-11-09,252.0,Food - Frozen Foods,Ambatondrazaka,337
+778,2025-01-06,461.0,Food - Beverages,Bedayu,279
+779,2024-12-09,609.0,Food - Baking,Bragança Paulista,307
+780,2025-06-09,480.0,Food - Breakfast,Newark,125
+781,2025-02-02,152.0,Food - Salads,Visoko,252
+782,2025-05-09,575.0,Clothing - Bottoms,Tiantang,156
+783,2025-01-08,344.0,Food - Baking,Zákupy,277
+784,2025-09-15,663.0,Food - Salads,Paris La Défense,27
+785,2025-09-19,961.0,Food - Condiments,Mangaran,23
+786,2025-09-05,912.0,Kitchen,Ekibastuz,37
+787,2025-08-09,369.0,Food - Produce,La Carlota,64
+788,2025-01-22,187.0,Home,Yushan,263
+789,2025-09-01,564.0,Clothing,Mapulo,41
+790,2025-04-26,294.0,Food - Condiments,Santa Rosa,169
+791,2025-01-03,747.0,Food - Snacks,Las Mesas,282
+792,2025-03-19,878.0,Food - Soups,Pingyang,207
+793,2025-05-28,312.0,Food - Breakfast,Philadelphia,137
+794,2025-05-31,168.0,Food - Bakery,Tyukalinsk,134
+795,2025-03-19,220.0,Kitchen,Baicaogou,207
+796,2025-02-08,826.0,Kitchen,Panggung,246
+797,2025-02-20,903.0,Accessories,Kieta,234
+798,2025-03-05,109.0,Food - Condiments,Xinyi,221
+799,2025-10-15,108.0,Food - Snacks,Xiangshi,-3
+800,2025-04-18,503.0,Food - Dairy,Oehala,177
+801,2025-10-04,780.0,Health,Probolinggo,8
+802,2024-10-30,946.0,Office,Salanegara,347
+803,2024-11-02,768.0,Food - Oils & Vinegars,Majan,344
+804,2025-03-15,853.0,Food - Breakfast,Bogandinskiy,211
+805,2025-02-28,281.0,Garden,Lingdi,226
+806,2025-02-08,963.0,Clothing - Bottoms,Megalochórion,246
+807,2025-05-24,604.0,Food - Bakery,Ramotswa,141
+808,2025-09-29,9.0,Food - Canned Soups,Tuopu,13
+809,2025-03-27,85.0,Food - Baking & Cooking,Rennes,199
+810,2025-02-16,836.0,Food - Snacks,Hongxing,238
+811,2025-02-20,825.0,Pets,Idkū,234
+812,2025-05-26,794.0,Garden,Yoshkar-Ola,139
+813,2025-09-08,700.0,Food - Snacks,Nyamanari,34
+814,2025-03-28,75.0,Kitchen,Rodhítsa,198
+815,2025-05-13,920.0,Food - Snacks,Ziyang,152
+816,2024-11-29,751.0,Kitchen,Xiyang,317
+817,2025-02-20,223.0,Toys,Aija,234
+818,2025-06-15,974.0,Clothing - Swimwear,Taiyuan,119
+819,2025-03-01,155.0,Food - Deli,Mladá Boleslav,225
+820,2024-12-24,446.0,Automotive,Dvurechensk,292
+821,2025-02-26,631.0,Outdoor,Soisy-sous-Montmorency,228
+822,2024-12-26,828.0,Food - Snacks,Ţammūn,290
+823,2025-06-18,608.0,Food - Grains,Kajuru,116
+824,2025-03-24,212.0,Kitchen,Hongsung,202
+825,2025-05-17,699.0,Food - Canned Goods,Melres,148
+826,2025-09-08,418.0,Food - Grains,Mantalongon,34
+827,2024-12-17,197.0,Home Security,Shifan,299
+828,2024-11-13,1000.0,Kitchen,Baiquan,333
+829,2025-07-04,692.0,Food - Produce,Nynäshamn,100
+830,2025-06-07,984.0,Fitness,Zhaitou,127
+831,2025-09-29,750.0,Audio,Lidköping,13
+832,2024-10-24,979.0,Accessories,Penamacor,353
+833,2025-07-14,690.0,Food - Condiments,Ristinummi,90
+834,2024-12-28,159.0,Food - Baking,Fort Worth,288
+835,2025-08-28,687.0,Bicycles,Lameiras,45
+836,2025-02-09,66.0,Electronics,San Bernardo,245
+837,2025-09-23,63.0,Food - Seasonings,Cabiao,19
+838,2024-10-19,891.0,Beauty,Gävle,358
+839,2024-12-29,569.0,Food - Meat,Eadestown,287
+840,2025-07-01,929.0,Food - Snacks,Wissembourg,103
+841,2025-03-01,139.0,Food - Frozen,Strohonivka,225
+842,2024-10-19,712.0,Smart Home,Itaberaí,358
+843,2025-10-06,715.0,Health,Granada,6
+844,2025-03-01,857.0,Home,Al ‘Azīzīyah,225
+845,2025-08-16,109.0,Food - Bakery,Florida,57
+846,2025-04-26,446.0,Garden,Pau,169
+847,2025-03-19,530.0,Food - Frozen Meals,Cube,207
+848,2025-07-03,973.0,Food - Condiments,Imeni Zhelyabova,101
+849,2025-01-31,477.0,Outdoor,Eskilstuna,254
+850,2025-05-27,186.0,Food - Snacks,Bataiporã,138
+851,2025-08-26,169.0,Food - Dairy,Goiânia,47
+852,2025-03-02,802.0,Home,Karangsumber,224
+853,2025-02-09,715.0,Food - Seasonings,Jieheshi,245
+854,2025-04-18,616.0,Food - Frozen Foods,Francisco Villa,177
+855,2025-03-15,524.0,Pets,Changgou,211
+856,2025-07-03,993.0,Garden,Lincheng,101
+857,2024-10-22,241.0,Food - Baking & Cooking,Amberd,355
+858,2025-03-31,687.0,Food - Salads,Sūq Sibāḩ,195
+859,2024-11-10,374.0,Food - Snacks,Geta,336
+860,2025-08-17,467.0,Food - Breakfast,Degan,56
+861,2024-11-23,491.0,Home,Daqingshan,323
+862,2025-06-04,267.0,Kitchen,Siemkowice,130
+863,2025-03-19,683.0,Health,Albany,207
+864,2025-04-09,349.0,Home Security,Januária,186
+865,2025-08-05,619.0,Kitchen,Chachagüí,68
+866,2025-09-30,790.0,Kitchen,Krasnyy Lyman,12
+867,2025-10-01,847.0,Health,Panognawan,11
+868,2025-06-26,345.0,Health,Tekstil’shchiki,108
+869,2025-06-17,628.0,Home,Zborište,117
+870,2024-12-15,662.0,Food - Frozen Meals,Karkkila,301
+871,2024-12-26,257.0,Kitchen,Quintas,290
+872,2025-03-20,922.0,Food - Condiments,Shashemenē,206
+873,2024-11-24,580.0,Home,Donskoy,322
+874,2024-12-05,892.0,Food - Dairy,Ituiutaba,311
+875,2025-05-18,627.0,Audio,Staraya Russa,147
+876,2025-10-12,884.0,Electronics,Villa Castelli,0
+877,2025-03-01,72.0,Outdoor,Bandar ‘Abbās,225
+878,2024-11-13,697.0,Home,Ḩakamā,333
+879,2025-02-10,63.0,Food - Snacks,Mrganush,244
+880,2024-10-30,755.0,Garden,Lenger,347
+881,2025-08-07,272.0,Food - Fresh Produce,Ekibastuz,66
+882,2025-05-14,614.0,Kitchen,Tinumpuk,151
+883,2025-03-17,971.0,Food - Snacks,Huangyuan Chengguanzhen,209
+884,2025-09-12,481.0,Food - Breakfast,Oklahoma City,30
+885,2025-09-25,767.0,Food - Snacks,Cibeureum,17
+886,2025-04-04,211.0,Garden,Urkarakh,191
+887,2024-11-14,610.0,Music,Palencia,332
+888,2025-06-23,800.0,Footwear,Pagelaran,111
+889,2025-05-09,970.0,Safety,San Juan de Dios,156
+890,2025-08-09,827.0,Food - Nuts,Kaduengang,64
+891,2025-03-05,3.0,Kitchen,Datuan,221
+892,2025-05-30,557.0,Travel,Samsan,135
+893,2025-02-20,687.0,Food - Beverages,Yangxunqiao,234
+894,2025-03-02,205.0,Outdoor,Nordeste,224
+895,2024-12-29,2.0,Electronics,Dayou,287
+896,2025-08-14,533.0,Food - Condiments,Dzüünharaa,59
+897,2024-11-13,518.0,Outdoor,Mobile,333
+898,2024-10-21,328.0,Office,Dalkey,356
+899,2025-01-27,1.0,Food,Matsumoto,258
+900,2024-11-16,40.0,Food - Salads,Fangli,330
+901,2025-03-18,757.0,Food - Canned Goods,Batutulis,208
+902,2025-07-02,738.0,Food - Baking,Yelyzavethradka,102
+903,2025-07-22,630.0,Fitness,Gashua,82
+904,2025-04-19,95.0,Gaming,Chengzi,176
+905,2025-09-26,461.0,Photography,Vällingby,16
+906,2025-08-30,11.0,Kitchen,Paragominas,43
+907,2024-12-06,80.0,Food - Condiments,Jbaïl,310
+908,2025-04-28,719.0,Health,Ganné Tiqwa,167
+909,2025-09-10,56.0,Clothing - Tops,Boudinar,32
+910,2024-11-24,236.0,Clothing - Bags,Bogovarovo,322
+911,2025-02-14,540.0,Travel,Zhuoshui,240
+912,2025-08-01,90.0,Kitchen,Horní Jelení,72
+913,2024-10-26,6.0,Food - Baking,Huancheng,351
+914,2024-12-19,177.0,Food - Dairy Alternatives,Nizhnepavlovka,297
+915,2025-07-27,201.0,Food - Beverages,Chak,77
+916,2025-05-28,873.0,Clothing - Shirts,Samokov,137
+917,2025-08-25,751.0,Beauty,El Doncello,48
+918,2025-07-20,305.0,Home,Shuangjing,84
+919,2025-04-08,668.0,Clothing - Accessories,Teculután,187
+920,2025-08-13,857.0,Food - Soups,Taung,60
+921,2025-07-11,672.0,Bicycles,Tanenofunan,93
+922,2025-07-16,84.0,Clothing - Outerwear,Lesnoy,88
+923,2025-01-18,801.0,Food - Condiments,Lomma,267
+924,2025-05-29,306.0,Outdoor,London,136
+925,2025-07-01,415.0,Food - Spices,Shabqadar,103
+926,2024-12-05,654.0,Crafts,Magallanes,311
+927,2025-06-22,796.0,Food - Snacks,Longzui,112
+928,2025-05-26,332.0,Food - Condiments,Dingbao,139
+929,2025-08-14,266.0,Office,Bęczarka,59
+930,2025-10-05,652.0,Home,Germiston,7
+931,2024-11-08,572.0,Clothing - Tops,Ozërsk,338
+932,2025-03-18,14.0,Kitchen,Huitán,208
+933,2025-02-04,871.0,Outdoor,Amuntai,250
+934,2024-12-09,290.0,Outdoor,Enhtal,307
+935,2025-06-22,271.0,Outdoor,Columbeira,112
+936,2025-04-04,102.0,Garden,Mohammedia,191
+937,2024-11-22,486.0,Food - Breakfast,Huandiqiao,324
+938,2025-02-03,712.0,Home,Santiago dos Velhos,251
+939,2025-05-27,944.0,Food - Frozen Food,Mali Iđoš,138
+940,2025-01-30,559.0,Clothing - Bottoms,Volodarsk,255
+941,2025-02-21,454.0,Food - Snacks,Tagkawayan Sabang,233
+942,2025-07-17,874.0,Food - Grains,Cambita Garabitos,87
+943,2025-05-31,454.0,Food - Snacks,La Troncal,134
+944,2025-10-07,696.0,Food - Sauces,Langres,5
+945,2025-06-30,982.0,Food - Condiments,Antrukan,104
+946,2025-05-21,136.0,Automotive,Si Ma Cai,144
+947,2025-01-20,538.0,Kitchen,Dimitrov,265
+948,2025-04-20,737.0,Pets,Piñahan,175
+949,2025-09-13,930.0,Food - Condiments,Xiwu,29
+950,2025-07-15,32.0,Outdoor,Baie-Comeau,89
+951,2024-12-26,463.0,Garden,Dąbie,290
+952,2025-08-27,316.0,Audio,Xilin,46
+953,2024-10-24,24.0,Food - Canned Goods,Kashihara-shi,353
+954,2025-01-05,284.0,Food - Condiments,Zhirnovsk,280
+955,2025-03-21,61.0,Electronics,Creil,205
+956,2025-01-22,366.0,Pets,Santa Marta de Penaguião,263
+957,2025-06-13,692.0,Home,Jingxi,121
+958,2025-05-16,35.0,Accessories,Kitahiroshima,149
+959,2025-08-07,494.0,Food - Baking,Drochia,66
+960,2024-10-27,220.0,Food - Dressing,Blaye,350
+961,2025-05-30,56.0,Food - Snacks,Gandi,135
+962,2025-08-28,576.0,Toys,Ma Đa Gui,45
+963,2025-06-14,564.0,Pets,Namangan,120
+964,2025-03-16,765.0,Clothing - Bottoms,Jeding,210
+965,2025-02-26,452.0,Home,Binalbagan,228
+966,2025-02-22,214.0,Food - Canned Goods,Cerquilho,232
+967,2025-06-14,925.0,Art Supplies,Port Area,120
+968,2025-03-30,592.0,Home,New Orleans,196
+969,2024-12-02,336.0,Clothing - Tops,Kulautuva,314
+970,2025-09-25,61.0,Food - Breakfast,Madaoua,17
+971,2024-10-20,145.0,Food - Oils & Vinegars,Shicha,357
+972,2024-11-28,841.0,Food - Beverages,Bueng Kum,318
+973,2025-06-24,513.0,Food - Snacks,Nato,110
+974,2024-12-11,953.0,Food - Canned Goods,Bilhó,305
+975,2025-05-29,870.0,Food - Frozen,Nongba,136
+976,2025-01-17,719.0,Photography,Laleng,268
+977,2025-03-14,821.0,Food - Bakery,Tugulym,212
+978,2024-12-15,320.0,Food - Prepared Foods,Banjar Asahduren,301
+979,2025-10-05,147.0,Health,Madagali,7
+980,2025-02-15,344.0,Fitness,Toulouse,239
+981,2025-02-24,934.0,Outdoor,Villa Nueva,230
+982,2025-05-28,72.0,Health,Hikone,137
+983,2025-07-10,789.0,Food - Snacks,Góra,94
+984,2025-01-11,570.0,Toys,Trelleborg,274
+985,2025-04-21,117.0,Food - Snacks,Khorol,174
+986,2025-04-07,301.0,Food - Condiments,Qorashina,188
+987,2025-01-23,534.0,Food - Salads,Sunne,262
+988,2025-09-11,330.0,Food - Soups,Lop,31
+989,2025-01-23,394.0,Home,Karanggeneng,262
+990,2025-04-30,177.0,Kitchen,Mons,165
+991,2024-12-28,326.0,Toys,Fulong,288
+992,2024-12-11,235.0,Food - Frozen Foods,Nizhnedevitsk,305
+993,2025-06-16,741.0,Pets,Oslo,118
+994,2025-07-08,261.0,Beauty,Pedro García,96
+995,2025-01-06,459.0,Clothing - Shoes,Gabahan,279
+996,2024-12-30,702.0,Food - Canned Goods,Bhairab Bāzār,286
+997,2025-05-10,285.0,Food - Vegetables,Lingion,155
+998,2025-02-28,979.0,Food - Frozen Foods,Oleksandriya,226
+999,2025-10-04,933.0,Office,Makurdi,8
+1000,2024-12-09,767.0,Food - Snacks,Ijuí,307
